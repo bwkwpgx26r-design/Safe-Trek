@@ -1,13 +1,17 @@
 {
   "expo": {
-    "name": "safetrek-app",
-    "slug": "safetrek-app",
+    "name": "SafeTrek",
+    "slug": "safetrek",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "de.safetrek.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "SafeTrek zeigt deinen Standort auf der Karte und im Notfall-Bereich, damit du ihn am Telefon durchgeben kannst. Er bleibt auf deinem Gerät."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -16,10 +20,24 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "de.safetrek.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "scheme": "safetrek",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-localization",
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "SafeTrek zeigt deinen Standort auf der Karte und im Notfall-Bereich, damit du ihn am Telefon durchgeben kannst. Er bleibt auf deinem Gerät."
+        }
+      ]
+    ]
   }
 }

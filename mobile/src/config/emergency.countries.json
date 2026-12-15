@@ -1,0 +1,8 @@
+{
+  "_kommentar": "Notrufnummern je Land. Vor Veröffentlichung mit offiziellen Stellen abgleichen.",
+  "DE": { "general": "112", "mountainRescue": { "number": "112", "note": "In Bayern wird die Bergwacht über die 112 alarmiert." } },
+  "AT": { "general": "112", "mountainRescue": { "number": "140", "note": "Alpinnotruf Österreich." } },
+  "IT": { "general": "112", "mountainRescue": { "number": "112", "note": "In Südtirol über die 112." } },
+  "CH": { "general": "112", "mountainRescue": { "number": "1414", "note": "Rega Luftrettung." } },
+  "sosEuAlp": { "ios": "https://apps.apple.com/app/id400099520", "android": "https://play.google.com/store/search?q=SOS%20EU%20ALP&c=apps" }
+}

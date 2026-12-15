@@ -1,0 +1,160 @@
+{
+  "app": { "name": "SafeTrek" },
+  "nav": { "emergency": "Notfall", "back": "Zurück", "next": "Weiter", "settings": "Einstellungen" },
+
+  "welcome": {
+    "title": "Willkommen bei SafeTrek",
+    "body": "SafeTrek hilft dir, für heute eine passende Wanderung zu wählen. Mit Plan B und C, Ausstiegen unterwegs und einer Umkehrzeit.",
+    "notMedical": "SafeTrek ist eine Planungshilfe für Wanderungen. Die App ist kein Medizinprodukt.",
+    "notEmergency": "SafeTrek ersetzt keinen Notruf und keine Bergrettung. Im Notfall: 112.",
+    "start": "Los geht's"
+  },
+
+  "consent": {
+    "title": "Deine Angaben bleiben auf deinem Gerät",
+    "body": "Damit SafeTrek passende Touren vorschlagen kann, fragen wir dich zum Beispiel, wie lange du bequem gehen kannst. Diese Angaben speichern wir nur auf deinem Gerät. Sie werden nicht an uns oder andere gesendet.",
+    "revoke": "Du kannst deine Zustimmung jederzeit in den Einstellungen widerrufen und alle Daten löschen.",
+    "checkbox": "Ich bin einverstanden, dass SafeTrek meine Angaben zur Belastbarkeit auf diesem Gerät verarbeitet.",
+    "agree": "Zustimmen und weiter",
+    "decline": "Nicht zustimmen",
+    "declinedTitle": "Kein Problem",
+    "declinedBody": "Ohne deine Zustimmung kann SafeTrek keine Touren für dich auswählen. Der Notfall-Bereich steht dir trotzdem jederzeit zur Verfügung.",
+    "changeMind": "Doch zustimmen"
+  },
+
+  "profileQ": {
+    "progress": "Frage {{current}} von {{total}}",
+    "unknown": "Weiß ich nicht",
+    "unknownHint": "Dann nehmen wir einen vorsichtigen Wert. Du kannst das später ändern.",
+    "comfortWalkMinutes": { "title": "Wie lange kannst du an einem guten Tag bequem gehen?", "example": "Zum Beispiel ein Spaziergang, nach dem du dich noch wohlfühlst.", "unit": "{{value}} Minuten" },
+    "maxAscentMeters": { "title": "Wie viele Höhenmeter bergauf sind für dich angenehm?", "example": "100 Höhenmeter sind etwa 35 Stockwerke Treppe.", "unit": "{{value}} Höhenmeter" },
+    "maxInclinePercent": { "title": "Wie steil darf ein Weg höchstens sein?", "example": "Eine Rampe für Rollstühle hat etwa 6 Prozent Steigung.",
+      "o5": "Fast flach", "o10": "Leicht ansteigend", "o15": "Spürbar steil", "o20": "Steil" },
+    "pauseEveryMinutes": { "title": "Nach wie vielen Minuten Gehen machst du gern eine Pause?", "example": "Wir erinnern dich unterwegs sanft daran.", "unit": "nach {{value}} Minuten" },
+    "pauseDurationMinutes": { "title": "Wie lange dauert deine Pause meistens?", "example": "Zum Hinsetzen, Trinken, Durchatmen.", "unit": "{{value}} Minuten" },
+    "needsSeating": { "title": "Brauchst du unterwegs Sitzgelegenheiten?", "example": "Zum Beispiel Bänke am Weg." },
+    "needsToilet": { "title": "Ist dir eine Toilette unterwegs wichtig?", "example": "Wir bevorzugen dann Touren mit Toilette." },
+    "heatSensitivity": { "title": "Wie gut kommst du mit Wärme zurecht?", "example": "Bei Hitze schlagen wir schattige Wege und frühere Startzeiten vor.",
+      "o1": "Wärme macht mir wenig aus", "o2": "Normal", "o3": "Wärme strengt mich schnell an" },
+    "exitDistancePreference": { "title": "Wie oft möchtest du unterwegs aussteigen können?", "example": "Ein Ausstieg ist zum Beispiel eine Bushaltestelle, ein Parkplatz oder eine Straße.",
+      "o1": "Etwa alle 15 Minuten", "o2": "Etwa alle 30 Minuten", "o3": "Etwa alle 45 Minuten" },
+    "companionMode": { "title": "Gehst du meistens allein oder mit Begleitung?", "example": "Das hilft uns bei Hinweisen zum Teilen deines Tourplans.",
+      "alone": "Allein", "accompanied": "Mit Begleitung" },
+    "yes": "Ja",
+    "no": "Nein",
+    "done": "Fertig"
+  },
+
+  "home": {
+    "title": "Heute",
+    "greeting": "Wie geht es dir heute? Lass uns eine passende Tour finden.",
+    "startCheck": "Tagescheck starten",
+    "editProfile": "Meine Angaben ändern"
+  },
+
+  "check": {
+    "energy": { "title": "Wie viel Energie hast du heute?", "low": "Wenig", "high": "Viel" },
+    "bodyFeeling": { "title": "Wie fühlt sich dein Körper heute an?", "low": "Nicht gut", "high": "Sehr gut" },
+    "confidence": { "title": "Wie zuversichtlich bist du für eine Tour heute?", "low": "Unsicher", "high": "Zuversichtlich" },
+    "shorter": { "title": "Möchtest du heute lieber eine kürzere Tour?", "yes": "Ja, lieber kürzer", "no": "Nein, passt so" },
+    "scale": "{{value}} von 5",
+    "resultTitle": "Danke!",
+    "result": "Heute schlagen wir dir Touren mit bis zu {{minutes}} Minuten vor. Das sind {{percent}} Prozent deiner üblichen Gehzeit.",
+    "showSuggestions": "Vorschläge ansehen"
+  },
+
+  "suggest": {
+    "title": "Vorschläge für heute",
+    "variant": { "A": "Plan A", "B": "Plan B", "C": "Plan C" },
+    "variantHint": { "A": "Die längste Tour, die zu deinen Angaben passt.", "B": "Etwas kürzer.", "C": "Kurz und entspannt." },
+    "minutes": "{{minutes}} Minuten mit Pausen",
+    "turnaround": "Umkehrzeit spätestens {{time}} Uhr",
+    "why": "Warum diese Tour?",
+    "uncertain": "Was wir nicht genau wissen",
+    "proOnly": "Plan B und C gibt es mit SafeTrek Pro.",
+    "noMatchTitle": "Heute passt keine unserer Touren",
+    "noMatchBody": "Das ist in Ordnung. Du entscheidest, was dir heute guttut.",
+    "dayNotes": "Hinweise für heute",
+    "earlierStart": "Unsere Empfehlung: Starte schon um {{time}} Uhr, solange es kühler ist.",
+    "youDecide": "Das ist unsere Empfehlung. Du entscheidest."
+  },
+
+  "reason": {
+    "fitsTime": "Mit {{minutes}} Minuten passt sie gut in dein Zeitfenster von heute ({{budget}} Minuten).",
+    "natureSpot": "Ein kurzes Naturerlebnis mit nur etwa {{minutes}} Minuten Gehzeit.",
+    "exitsEvery": "Du kommst höchstens alle {{minutes}} Minuten an einem Ausstieg vorbei.",
+    "shady": "Etwa {{percent}} Prozent des Weges liegen im Schatten.",
+    "benches": "Unterwegs gibt es {{count}} Bänke.",
+    "toilet": "Unterwegs gibt es eine Toilette.",
+    "ascent": "Nur {{ascent}} Höhenmeter bergauf, heute passen bis zu {{max}}."
+  },
+
+  "uncertainty": {
+    "profileDefaults": "Bei manchen Fragen hast du „weiß ich nicht“ gewählt. Wir haben vorsichtige Werte genommen.",
+    "noWeather": "Wir haben gerade keine Wetterdaten. Bitte prüfe das Wetter selbst.",
+    "weatherOld": "Die Wetterdaten sind {{minutes}} Minuten alt.",
+    "noWeatherForWindow": "Für deine Tourzeit haben wir keine Wetterdaten.",
+    "thunderUnknown": "Die Wetterquelle sagt nichts über Gewitter.",
+    "tourUnverified": "Diese Tour wurde noch nicht vor Ort geprüft. Die Daten stammen aus OpenStreetMap.",
+    "tourDataOld": "Die Tour wurde zuletzt am {{verifiedAt}} geprüft.",
+    "noToiletKnown": "Wir kennen unterwegs keine Toilette.",
+    "exampleTour": "Dies ist eine Beispieltour für die Entwicklung."
+  },
+
+  "warning": {
+    "thunder": "Gewitter möglich (bis {{percent}} %). Wir zeigen dir nur Wege ohne ausgesetzte Stellen.",
+    "heat": "Heute wird es warm (bis {{temperature}} °C). Wir bevorzugen schattige Wege.",
+    "wind": "Starker Wind (Böen bis {{gust}} km/h). Wir zeigen dir nur geschützte Wege."
+  },
+
+  "excluded": {
+    "missingData": "Uns fehlen wichtige Angaben zu dieser Tour.",
+    "tooSteep": "Ein Abschnitt ist mit {{incline}} % steiler als deine {{max}} %.",
+    "tooMuchAscent": "{{ascent}} Höhenmeter sind heute mehr als die passenden {{max}}.",
+    "exitsTooFarApart": "Bis zum nächsten Ausstieg sind es bis zu {{gap}} Minuten.",
+    "exposedThunder": "Ausgesetzte Stellen bei Gewittergefahr.",
+    "exposedWind": "Ausgesetzte Stellen bei starkem Wind.",
+    "tooLate": "Du kämst erst nach der empfohlenen Ankunftszeit zurück.",
+    "tooLongToday": "Mit {{minutes}} Minuten heute zu lang."
+  },
+
+  "alternative": {
+    "shortNatureMoment": "Ein kurzer Moment in der Natur: eine Bank am See oder ein Aussichtspunkt nahe am Parkplatz.",
+    "otherDay": "Ein anderer Tag. Die Touren laufen nicht weg.",
+    "restIsGood": "Ausruhen ist auch eine gute Entscheidung."
+  },
+
+  "emergency": {
+    "title": "Notfall",
+    "call112": "112 anrufen",
+    "call112Hint": "Europaweiter Notruf. Funktioniert auch ohne Guthaben.",
+    "notReplace": "SafeTrek ersetzt keinen Notruf und keine Bergrettung.",
+    "location": "Dein Standort",
+    "locating": "Standort wird ermittelt …",
+    "locationDenied": "Kein Zugriff auf den Standort. Beschreibe am Telefon, wo du bist: Weg, Ort, letzte Bank oder Haltestelle.",
+    "locationError": "Standort gerade nicht verfügbar. Versuche es unter freiem Himmel noch einmal.",
+    "accuracy": "Genauigkeit etwa {{meters}} Meter",
+    "readAloud": "Zum Vorlesen",
+    "latitude": "Breite",
+    "longitude": "Länge",
+    "refresh": "Standort neu ermitteln",
+    "wQuestions": "Am Telefon: die W-Fragen",
+    "w": {
+      "where": "Wo ist es passiert?",
+      "what": "Was ist passiert?",
+      "howMany": "Wie viele Personen sind betroffen?",
+      "which": "Welche Verletzungen oder Beschwerden?",
+      "wait": "Warten auf Rückfragen. Nicht auflegen."
+    },
+    "mountainRescue": "Bergrettung",
+    "firstSteps": "Bis Hilfe kommt",
+    "steps": {
+      "warm": "Warm halten: Jacke, Rettungsdecke, nicht auf kaltem Boden sitzen.",
+      "stay": "Am Ort bleiben, wenn es dort nicht gefährlich ist.",
+      "visible": "Sichtbar machen: helle Kleidung, Handylicht, rufen.",
+      "battery": "Akku sparen: Bildschirm aus, nur für Anrufe nutzen."
+    },
+    "sosApp": "App SOS EU ALP öffnen",
+    "sosAppHint": "Offizielle Notruf-App für Bayern, Tirol und Südtirol. Sie übermittelt deinen Standort an die Leitstelle."
+  }
+}
