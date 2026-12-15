@@ -3,6 +3,10 @@ OSM = os.environ.get('OSM_DIR', 'osm-cache')
 src = {
  'osterseen': {'id': 'osterseen-iffeldorf', 'name': 'Osterseen bei Iffeldorf',
    'seasonNotes': 'Wiesen-, Wald- und Moorwege. Der direkte Uferpfad am Fohnsee ist wurzelig (laut öffentlicher Tourenbeschreibung). Baden nur an ausgewiesenen Badestellen.'},
+ 'loisach': {'id': 'loisach-garmisch-farchant', 'name': 'Loisach-Uferweg Garmisch – Farchant',
+   'seasonNotes': 'Flacher Weg entlang der Loisach, Start und Ziel am Bahnhof. Rückfahrt mit der Bahn einplanen.'},
+ 'staffelsee': {'id': 'staffelsee-murnau', 'name': 'Staffelsee bei Murnau',
+   'seasonNotes': 'Uferweg zwischen Murnau, Seehausen und Rieden. Start am Bahnhof Murnau, Rückfahrt mit dem Bus.'},
  'eibsee': {'id': 'eibsee-grainau', 'name': 'Eibsee bei Grainau',
    'seasonNotes': 'Gut ausgebauter Schotterweg (laut öffentlichen Tourenbeschreibungen). Parkplatz gebührenpflichtig, an vollen Tagen sehr belebt. Im Winter teils glatt.'},
 }

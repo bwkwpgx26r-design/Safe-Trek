@@ -1,0 +1,48 @@
+[
+ {
+  "id": "staffelsee-murnau-rieden",
+  "label": "Staffelsee-Ufer Murnau \u2013 Seehausen \u2013 Rieden",
+  "shape": "point_to_point",
+  "waypoints": [
+   [
+    11.1928,
+    47.6823
+   ],
+   [
+    11.1881,
+    47.6808
+   ],
+   [
+    11.1888,
+    47.6876
+   ],
+   [
+    11.185,
+    47.6902
+   ],
+   [
+    11.1825,
+    47.7045
+   ]
+  ]
+ },
+ {
+  "id": "staffelsee-murnau-seehausen",
+  "label": "Murnau \u2013 Strandbad \u2013 Seehausen",
+  "shape": "point_to_point",
+  "waypoints": [
+   [
+    11.1928,
+    47.6823
+   ],
+   [
+    11.1881,
+    47.6808
+   ],
+   [
+    11.1888,
+    47.6876
+   ]
+  ]
+ }
+]

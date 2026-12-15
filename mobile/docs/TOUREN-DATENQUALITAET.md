@@ -1,6 +1,6 @@
 # Pilot-Touren: Herkunft und Datenqualität
 
-Stand: 15.12.2026. Beide Touren sind **nicht vor Ort geprüft** (`verifiedAt = null`). Die App zeigt das bei jedem Vorschlag als Unsicherheit an.
+Stand: 15.12.2026. Alle vier Touren sind **nicht vor Ort geprüft** (`verifiedAt = null`). Die App zeigt das bei jedem Vorschlag als Unsicherheit an.
 
 ## Übersicht (berechnet)
 
@@ -9,6 +9,10 @@ Stand: 15.12.2026. Beide Touren sind **nicht vor Ort geprüft** (`verifiedAt = n
 | Osterseen bei Iffeldorf | Fohnsee-Runde über die Blaue Gumpe | 4.5 km | 80 min | 18 m | 4.4 % | 49 min | 13 | 2 |
 | Osterseen bei Iffeldorf | Kurze Runde zum Fohnsee-Ufer | 3.3 km | 58 min | 4 m | 3.1 % | 8 min | 7 | 2 |
 | Osterseen bei Iffeldorf | Aussichtspunkt Alpenpanorama | 0.0 km | 1 min | 0 m | 0.0 % | 1 min | 2 | 0 |
+| Loisach-Uferweg Garmisch – Farchant | Loisach-Uferweg Garmisch – Farchant | 6.9 km | 119 min | 0 m | 1.3 % | 21 min | 32 | 4 |
+| Loisach-Uferweg Garmisch – Farchant | Loisach-Uferweg Garmisch – Burgrain | 4.7 km | 80 min | 4 m | 1.9 % | 21 min | 23 | 4 |
+| Staffelsee bei Murnau | Staffelsee-Ufer Murnau – Seehausen – Rieden | 5.4 km | 100 min | 36 m | 9.1 % | 26 min | 21 | 1 |
+| Staffelsee bei Murnau | Murnau – Strandbad – Seehausen | 1.7 km | 33 min | 20 m | 9.3 % | 15 min | 12 | 1 |
 | Eibsee bei Grainau | Große Runde um den See | 7.2 km | 137 min | 89 m | 13.2 % | 137 min | 36 | 4 |
 | Eibsee bei Grainau | Am Nordufer ein Stück hin und zurück | 1.4 km | 27 min | 15 m | 7.6 % | 27 min | 11 | 1 |
 | Eibsee bei Grainau | Kurzer Uferweg zum Aussichtspunkt | 0.9 km | 16 min | 9 m | 3.8 % | 15 min | 10 | 2 |
@@ -23,6 +27,8 @@ Gehzeit nach DIN 33466 mit gemütlichen 3,5 km/h, 300 Hm/h aufwärts, 500 Hm/h a
 - Routen werden mit `tools/build_route.py` aus Wegpunkten erzeugt (`tools/*_spec.json`) und mit `tools/to_seed.py` ins App-Format gebracht.
 
 ## Was die Regel-Engine damit macht
+
+- **Loisach-Uferweg und Staffelsee:** erfüllen die Regeln am besten. Bahnhof bzw. Bus an Start und Ziel, flach, höchstens 21–26 Minuten zwischen Ausstiegen. Achtung: Strecken von A nach B, die Rückfahrt mit Bahn oder Bus muss eingeplant werden.
 
 - **Eibsee, Große Runde:** wird nie vorgeschlagen. Zwischen Start und Ziel gibt es keinen Ausstieg mit Bus, Bahn, Parkplatz oder öffentlicher Straße (über 2 Stunden). Außerdem meldet das Geländemodell eine Stelle mit 13 % Steigung, die vermutlich ein Messfehler am steilen Ufer ist.
 - **Osterseen, Fohnsee-Runde:** fällt mit 49 Minuten ohne Ausstieg knapp durch (Grenze 45 Minuten). Das Stück westlich der Seen über „Am Brücklein“ ist ein Feldweg ohne Zufahrt.

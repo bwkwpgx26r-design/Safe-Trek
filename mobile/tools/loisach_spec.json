@@ -1,0 +1,56 @@
+[
+ {
+  "id": "loisach-garmisch-farchant",
+  "label": "Loisach-Uferweg Garmisch \u2013 Farchant",
+  "shape": "point_to_point",
+  "waypoints": [
+   [
+    11.097,
+    47.4915
+   ],
+   [
+    11.0882,
+    47.4954
+   ],
+   [
+    11.0985,
+    47.508
+   ],
+   [
+    11.104,
+    47.516
+   ],
+   [
+    11.112,
+    47.524
+   ],
+   [
+    11.1149,
+    47.5311
+   ]
+  ]
+ },
+ {
+  "id": "loisach-garmisch-burgrain",
+  "label": "Loisach-Uferweg Garmisch \u2013 Burgrain",
+  "shape": "point_to_point",
+  "waypoints": [
+   [
+    11.097,
+    47.4915
+   ],
+   [
+    11.0882,
+    47.4954
+   ],
+   [
+    11.0985,
+    47.508
+   ],
+   [
+    11.1008,
+    47.5166
+   ]
+  ]
+ }
+]

@@ -1712,6 +1712,3553 @@
    ]
   },
   {
+   "id": "loisach-garmisch-farchant",
+   "name": "Loisach-Uferweg Garmisch – Farchant",
+   "regionId": "starnberg-garmisch",
+   "seasonNotes": "Flacher Weg entlang der Loisach, Start und Ziel am Bahnhof. Rückfahrt mit der Bahn einplanen.",
+   "verifiedAt": null,
+   "verifiedBy": null,
+   "isExample": false,
+   "routes": [
+    {
+     "id": "loisach-garmisch-farchant",
+     "tourId": "loisach-garmisch-farchant",
+     "label": "Loisach-Uferweg Garmisch – Farchant",
+     "kind": "hike",
+     "shape": "point_to_point",
+     "start": {
+      "lat": 47.491505,
+      "lon": 11.096994
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 408,
+       "minutes": 7.0,
+       "inclinePercent": 0.8,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 408,
+       "toM": 816,
+       "minutes": 7.0,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": "paving_stones",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 816,
+       "toM": 1224,
+       "minutes": 7.0,
+       "inclinePercent": 0.9,
+       "ascentM": 0,
+       "surface": "unpaved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1224,
+       "toM": 1632,
+       "minutes": 7.2,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 4,
+       "fromM": 1632,
+       "toM": 2040,
+       "minutes": 7.0,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": "unpaved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 5,
+       "fromM": 2040,
+       "toM": 2448,
+       "minutes": 7.0,
+       "inclinePercent": 0.3,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 6,
+       "fromM": 2448,
+       "toM": 2856,
+       "minutes": 7.0,
+       "inclinePercent": 0.7,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 7,
+       "fromM": 2856,
+       "toM": 3264,
+       "minutes": 7.0,
+       "inclinePercent": 1.0,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 8,
+       "fromM": 3264,
+       "toM": 3672,
+       "minutes": 7.0,
+       "inclinePercent": 0.9,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 9,
+       "fromM": 3672,
+       "toM": 4080,
+       "minutes": 7.0,
+       "inclinePercent": 1.0,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 10,
+       "fromM": 4080,
+       "toM": 4488,
+       "minutes": 7.0,
+       "inclinePercent": 1.3,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 11,
+       "fromM": 4488,
+       "toM": 4896,
+       "minutes": 7.0,
+       "inclinePercent": 0.7,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 12,
+       "fromM": 4896,
+       "toM": 5304,
+       "minutes": 7.0,
+       "inclinePercent": 0.3,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 13,
+       "fromM": 5304,
+       "toM": 5712,
+       "minutes": 7.0,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 14,
+       "fromM": 5712,
+       "toM": 6120,
+       "minutes": 7.0,
+       "inclinePercent": 1.1,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 15,
+       "fromM": 6120,
+       "toM": 6528,
+       "minutes": 7.0,
+       "inclinePercent": 0.6,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 16,
+       "fromM": 6528,
+       "toM": 6936,
+       "minutes": 7.0,
+       "inclinePercent": 0.9,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "loisach-garmisch-farchant-x0",
+       "type": "bus_stop",
+       "name": "Garmisch-Partenkirchen",
+       "lat": 47.491541,
+       "lon": 11.097018,
+       "atM": 3,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x1",
+       "type": "parking",
+       "name": "Olympiastraße",
+       "lat": 47.491509,
+       "lon": 11.095647,
+       "atM": 199,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x2",
+       "type": "road",
+       "name": "Olympiastraße",
+       "lat": 47.492244,
+       "lon": 11.09431,
+       "atM": 318,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x3",
+       "type": "parking",
+       "name": "Olympiastraße",
+       "lat": 47.493538,
+       "lon": 11.09242,
+       "atM": 510,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x4",
+       "type": "parking",
+       "name": "Kongresshaus",
+       "lat": 47.49566,
+       "lon": 11.092154,
+       "atM": 684,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x5",
+       "type": "bus_stop",
+       "name": "Loisachbrücke",
+       "lat": 47.495392,
+       "lon": 11.088194,
+       "atM": 1026,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x6",
+       "type": "road",
+       "name": "Fürstenstraße",
+       "lat": 47.495504,
+       "lon": 11.088275,
+       "atM": 1051,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x7",
+       "type": "parking",
+       "name": "Wittelsbacher Park",
+       "lat": 47.497653,
+       "lon": 11.089951,
+       "atM": 1464,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x8",
+       "type": "road",
+       "name": "Längenwangstraße",
+       "lat": 47.498361,
+       "lon": 11.09109,
+       "atM": 1586,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x9",
+       "type": "parking",
+       "name": null,
+       "lat": 47.500032,
+       "lon": 11.096832,
+       "atM": 2251,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x10",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.511213,
+       "lon": 11.099197,
+       "atM": 3477,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x11",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.51187,
+       "lon": 11.100988,
+       "atM": 3631,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x12",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.51244,
+       "lon": 11.103219,
+       "atM": 3823,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x13",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.512614,
+       "lon": 11.103067,
+       "atM": 3978,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x14",
+       "type": "road",
+       "name": "Schloßwaldstraße",
+       "lat": 47.515457,
+       "lon": 11.102717,
+       "atM": 4381,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x15",
+       "type": "parking",
+       "name": "Schloßwaldstraße",
+       "lat": 47.517534,
+       "lon": 11.104496,
+       "atM": 4687,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x16",
+       "type": "bus_stop",
+       "name": "Steigfeldstraße",
+       "lat": 47.517646,
+       "lon": 11.104571,
+       "atM": 4726,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x17",
+       "type": "road",
+       "name": "Steigfeldstraße",
+       "lat": 47.517787,
+       "lon": 11.107491,
+       "atM": 4915,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x18",
+       "type": "bus_stop",
+       "name": "Loisachauen",
+       "lat": 47.51751,
+       "lon": 11.109814,
+       "atM": 5167,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x19",
+       "type": "road",
+       "name": "Partenkirchner Straße",
+       "lat": 47.518646,
+       "lon": 11.110417,
+       "atM": 5321,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x20",
+       "type": "parking",
+       "name": "Partenkirchner Straße",
+       "lat": 47.521164,
+       "lon": 11.111797,
+       "atM": 5619,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x21",
+       "type": "parking",
+       "name": "Partenkirchner Straße",
+       "lat": 47.521415,
+       "lon": 11.111086,
+       "atM": 5639,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x22",
+       "type": "road",
+       "name": "Partenkirchner Straße",
+       "lat": 47.522777,
+       "lon": 11.112037,
+       "atM": 5801,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x23",
+       "type": "road",
+       "name": "Partenkirchner Straße",
+       "lat": 47.524125,
+       "lon": 11.11266,
+       "atM": 5959,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x24",
+       "type": "road",
+       "name": "Partenkirchner Straße",
+       "lat": 47.525634,
+       "lon": 11.113522,
+       "atM": 6139,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x25",
+       "type": "road",
+       "name": "Partenkirchner Straße",
+       "lat": 47.52712,
+       "lon": 11.114026,
+       "atM": 6309,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x26",
+       "type": "bus_stop",
+       "name": "Forchant",
+       "lat": 47.529582,
+       "lon": 11.114222,
+       "atM": 6577,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x27",
+       "type": "parking",
+       "name": "Parkplatz Loisachstraße",
+       "lat": 47.53017,
+       "lon": 11.116506,
+       "atM": 6766,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-farchant-x28",
+       "type": "bus_stop",
+       "name": "Farchant",
+       "lat": 47.531106,
+       "lon": 11.114872,
+       "atM": 6936,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "loisach-garmisch-farchant-a0",
+       "type": "bench",
+       "lat": 47.496088,
+       "lon": 11.089587,
+       "atM": 1269
+      },
+      {
+       "id": "loisach-garmisch-farchant-a1",
+       "type": "bench",
+       "lat": 47.496065,
+       "lon": 11.08958,
+       "atM": 1267
+      },
+      {
+       "id": "loisach-garmisch-farchant-a2",
+       "type": "bench",
+       "lat": 47.496268,
+       "lon": 11.089659,
+       "atM": 1290
+      },
+      {
+       "id": "loisach-garmisch-farchant-a3",
+       "type": "bench",
+       "lat": 47.496606,
+       "lon": 11.089957,
+       "atM": 1333
+      },
+      {
+       "id": "loisach-garmisch-farchant-a4",
+       "type": "toilet",
+       "lat": 47.49553,
+       "lon": 11.090646,
+       "atM": 834
+      },
+      {
+       "id": "loisach-garmisch-farchant-a5",
+       "type": "bench",
+       "lat": 47.495656,
+       "lon": 11.08964,
+       "atM": 1221
+      },
+      {
+       "id": "loisach-garmisch-farchant-a6",
+       "type": "bench",
+       "lat": 47.495521,
+       "lon": 11.089545,
+       "atM": 1206
+      },
+      {
+       "id": "loisach-garmisch-farchant-a7",
+       "type": "bench",
+       "lat": 47.495471,
+       "lon": 11.089559,
+       "atM": 1200
+      },
+      {
+       "id": "loisach-garmisch-farchant-a8",
+       "type": "bench",
+       "lat": 47.49544,
+       "lon": 11.089569,
+       "atM": 1197
+      },
+      {
+       "id": "loisach-garmisch-farchant-a9",
+       "type": "bench",
+       "lat": 47.495341,
+       "lon": 11.090002,
+       "atM": 859
+      },
+      {
+       "id": "loisach-garmisch-farchant-a10",
+       "type": "bench",
+       "lat": 47.495015,
+       "lon": 11.090782,
+       "atM": 779
+      },
+      {
+       "id": "loisach-garmisch-farchant-a11",
+       "type": "bench",
+       "lat": 47.49508,
+       "lon": 11.090779,
+       "atM": 785
+      },
+      {
+       "id": "loisach-garmisch-farchant-a12",
+       "type": "bench",
+       "lat": 47.495059,
+       "lon": 11.090718,
+       "atM": 785
+      },
+      {
+       "id": "loisach-garmisch-farchant-a13",
+       "type": "bench",
+       "lat": 47.494811,
+       "lon": 11.090654,
+       "atM": 763
+      },
+      {
+       "id": "loisach-garmisch-farchant-a14",
+       "type": "bench",
+       "lat": 47.494811,
+       "lon": 11.090654,
+       "atM": 763
+      },
+      {
+       "id": "loisach-garmisch-farchant-a15",
+       "type": "bench",
+       "lat": 47.494881,
+       "lon": 11.092406,
+       "atM": 638
+      },
+      {
+       "id": "loisach-garmisch-farchant-a16",
+       "type": "bench",
+       "lat": 47.494869,
+       "lon": 11.092416,
+       "atM": 638
+      },
+      {
+       "id": "loisach-garmisch-farchant-a17",
+       "type": "toilet",
+       "lat": 47.494596,
+       "lon": 11.091409,
+       "atM": 708
+      },
+      {
+       "id": "loisach-garmisch-farchant-a18",
+       "type": "toilet",
+       "lat": 47.494868,
+       "lon": 11.091516,
+       "atM": 705
+      },
+      {
+       "id": "loisach-garmisch-farchant-a19",
+       "type": "bench",
+       "lat": 47.494941,
+       "lon": 11.091893,
+       "atM": 682
+      },
+      {
+       "id": "loisach-garmisch-farchant-a20",
+       "type": "bench",
+       "lat": 47.494924,
+       "lon": 11.091856,
+       "atM": 684
+      },
+      {
+       "id": "loisach-garmisch-farchant-a21",
+       "type": "bench",
+       "lat": 47.49498,
+       "lon": 11.092,
+       "atM": 676
+      },
+      {
+       "id": "loisach-garmisch-farchant-a22",
+       "type": "bench",
+       "lat": 47.494994,
+       "lon": 11.092043,
+       "atM": 674
+      },
+      {
+       "id": "loisach-garmisch-farchant-a23",
+       "type": "bench",
+       "lat": 47.495006,
+       "lon": 11.092087,
+       "atM": 671
+      },
+      {
+       "id": "loisach-garmisch-farchant-a24",
+       "type": "bench",
+       "lat": 47.496717,
+       "lon": 11.090163,
+       "atM": 1352
+      },
+      {
+       "id": "loisach-garmisch-farchant-a25",
+       "type": "toilet",
+       "lat": 47.514552,
+       "lon": 11.103707,
+       "atM": 4225
+      },
+      {
+       "id": "loisach-garmisch-farchant-a26",
+       "type": "bench",
+       "lat": 47.51458,
+       "lon": 11.103892,
+       "atM": 4238
+      },
+      {
+       "id": "loisach-garmisch-farchant-a27",
+       "type": "bench",
+       "lat": 47.522207,
+       "lon": 11.112003,
+       "atM": 5738
+      },
+      {
+       "id": "loisach-garmisch-farchant-a28",
+       "type": "bench",
+       "lat": 47.529841,
+       "lon": 11.116573,
+       "atM": 6729
+      },
+      {
+       "id": "loisach-garmisch-farchant-a29",
+       "type": "bench",
+       "lat": 47.529877,
+       "lon": 11.116552,
+       "atM": 6733
+      },
+      {
+       "id": "loisach-garmisch-farchant-a30",
+       "type": "water",
+       "lat": 47.529885,
+       "lon": 11.116618,
+       "atM": 6733
+      },
+      {
+       "id": "loisach-garmisch-farchant-a31",
+       "type": "bench",
+       "lat": 47.529969,
+       "lon": 11.116658,
+       "atM": 6742
+      },
+      {
+       "id": "loisach-garmisch-farchant-a32",
+       "type": "bench",
+       "lat": 47.529913,
+       "lon": 11.116541,
+       "atM": 6737
+      },
+      {
+       "id": "loisach-garmisch-farchant-a33",
+       "type": "bench",
+       "lat": 47.529953,
+       "lon": 11.116564,
+       "atM": 6742
+      },
+      {
+       "id": "loisach-garmisch-farchant-a34",
+       "type": "bench",
+       "lat": 47.529702,
+       "lon": 11.114434,
+       "atM": 6579
+      },
+      {
+       "id": "loisach-garmisch-farchant-a35",
+       "type": "bench",
+       "lat": 47.529709,
+       "lon": 11.114379,
+       "atM": 6579
+      },
+      {
+       "id": "loisach-garmisch-farchant-a36",
+       "type": "bench",
+       "lat": 47.526725,
+       "lon": 11.113966,
+       "atM": 6265
+      }
+     ],
+     "totalAscentM": 0,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        11.096994,
+        47.491505
+       ],
+       [
+        11.097038,
+        47.491518
+       ],
+       [
+        11.097079,
+        47.491453
+       ],
+       [
+        11.095384,
+        47.490957
+       ],
+       [
+        11.094802,
+        47.491917
+       ],
+       [
+        11.094082,
+        47.492361
+       ],
+       [
+        11.093376,
+        47.492973
+       ],
+       [
+        11.092947,
+        47.493598
+       ],
+       [
+        11.092514,
+        47.494379
+       ],
+       [
+        11.09238,
+        47.494744
+       ],
+       [
+        11.092183,
+        47.49472
+       ],
+       [
+        11.091791,
+        47.494821
+       ],
+       [
+        11.091423,
+        47.494846
+       ],
+       [
+        11.090793,
+        47.494829
+       ],
+       [
+        11.090316,
+        47.495412
+       ],
+       [
+        11.089568,
+        47.495317
+       ],
+       [
+        11.089115,
+        47.495696
+       ],
+       [
+        11.088601,
+        47.495637
+       ],
+       [
+        11.088059,
+        47.495429
+       ],
+       [
+        11.088275,
+        47.495504
+       ],
+       [
+        11.088601,
+        47.495637
+       ],
+       [
+        11.088883,
+        47.495687
+       ],
+       [
+        11.089115,
+        47.495696
+       ],
+       [
+        11.089442,
+        47.495386
+       ],
+       [
+        11.089568,
+        47.495317
+       ],
+       [
+        11.089682,
+        47.495331
+       ],
+       [
+        11.089588,
+        47.495473
+       ],
+       [
+        11.08957,
+        47.495623
+       ],
+       [
+        11.089629,
+        47.49592
+       ],
+       [
+        11.08959,
+        47.496019
+       ],
+       [
+        11.089617,
+        47.49612
+       ],
+       [
+        11.089904,
+        47.496527
+       ],
+       [
+        11.090276,
+        47.496742
+       ],
+       [
+        11.090186,
+        47.497078
+       ],
+       [
+        11.090324,
+        47.497061
+       ],
+       [
+        11.090561,
+        47.497165
+       ],
+       [
+        11.090571,
+        47.497226
+       ],
+       [
+        11.090412,
+        47.497424
+       ],
+       [
+        11.090625,
+        47.497536
+       ],
+       [
+        11.09075,
+        47.49782
+       ],
+       [
+        11.091013,
+        47.498204
+       ],
+       [
+        11.091113,
+        47.498251
+       ],
+       [
+        11.09109,
+        47.498361
+       ],
+       [
+        11.091151,
+        47.498462
+       ],
+       [
+        11.091943,
+        47.499521
+       ],
+       [
+        11.092089,
+        47.499891
+       ],
+       [
+        11.092116,
+        47.50102
+       ],
+       [
+        11.092294,
+        47.501174
+       ],
+       [
+        11.09247,
+        47.50127
+       ],
+       [
+        11.092633,
+        47.501264
+       ],
+       [
+        11.093488,
+        47.500738
+       ],
+       [
+        11.09425,
+        47.500615
+       ],
+       [
+        11.094575,
+        47.500716
+       ],
+       [
+        11.094987,
+        47.501065
+       ],
+       [
+        11.095088,
+        47.501093
+       ],
+       [
+        11.095376,
+        47.50101
+       ],
+       [
+        11.095676,
+        47.500773
+       ],
+       [
+        11.095846,
+        47.500894
+       ],
+       [
+        11.096364,
+        47.502609
+       ],
+       [
+        11.096295,
+        47.502933
+       ],
+       [
+        11.0964,
+        47.503261
+       ],
+       [
+        11.096639,
+        47.503555
+       ],
+       [
+        11.096746,
+        47.503925
+       ],
+       [
+        11.099161,
+        47.50862
+       ],
+       [
+        11.099661,
+        47.509363
+       ],
+       [
+        11.099637,
+        47.509594
+       ],
+       [
+        11.099484,
+        47.50965
+       ],
+       [
+        11.099539,
+        47.51007
+       ],
+       [
+        11.099474,
+        47.510194
+       ],
+       [
+        11.099277,
+        47.51031
+       ],
+       [
+        11.099205,
+        47.510418
+       ],
+       [
+        11.099197,
+        47.511213
+       ],
+       [
+        11.100159,
+        47.511648
+       ],
+       [
+        11.100696,
+        47.511808
+       ],
+       [
+        11.101299,
+        47.511925
+       ],
+       [
+        11.102288,
+        47.511933
+       ],
+       [
+        11.102619,
+        47.511986
+       ],
+       [
+        11.103219,
+        47.51244
+       ],
+       [
+        11.103514,
+        47.512772
+       ],
+       [
+        11.103724,
+        47.51309
+       ],
+       [
+        11.103067,
+        47.512614
+       ],
+       [
+        11.102661,
+        47.513039
+       ],
+       [
+        11.102808,
+        47.513119
+       ],
+       [
+        11.102891,
+        47.513247
+       ],
+       [
+        11.103018,
+        47.513297
+       ],
+       [
+        11.103346,
+        47.513802
+       ],
+       [
+        11.103711,
+        47.514242
+       ],
+       [
+        11.103748,
+        47.514334
+       ],
+       [
+        11.103699,
+        47.514485
+       ],
+       [
+        11.103882,
+        47.514596
+       ],
+       [
+        11.103879,
+        47.514814
+       ],
+       [
+        11.103435,
+        47.514916
+       ],
+       [
+        11.102717,
+        47.515457
+       ],
+       [
+        11.10331,
+        47.515835
+       ],
+       [
+        11.103687,
+        47.516374
+       ],
+       [
+        11.103952,
+        47.516306
+       ],
+       [
+        11.103687,
+        47.516374
+       ],
+       [
+        11.104126,
+        47.516884
+       ],
+       [
+        11.104929,
+        47.517435
+       ],
+       [
+        11.10502,
+        47.517516
+       ],
+       [
+        11.105033,
+        47.517624
+       ],
+       [
+        11.105768,
+        47.517784
+       ],
+       [
+        11.107491,
+        47.517787
+       ],
+       [
+        11.107463,
+        47.517564
+       ],
+       [
+        11.107366,
+        47.517491
+       ],
+       [
+        11.107729,
+        47.517312
+       ],
+       [
+        11.108286,
+        47.517327
+       ],
+       [
+        11.108963,
+        47.517187
+       ],
+       [
+        11.109427,
+        47.517187
+       ],
+       [
+        11.109587,
+        47.517207
+       ],
+       [
+        11.109708,
+        47.517327
+       ],
+       [
+        11.109789,
+        47.517507
+       ],
+       [
+        11.109796,
+        47.518142
+       ],
+       [
+        11.110057,
+        47.518148
+       ],
+       [
+        11.110058,
+        47.518242
+       ],
+       [
+        11.110218,
+        47.518335
+       ],
+       [
+        11.111034,
+        47.519492
+       ],
+       [
+        11.111422,
+        47.520355
+       ],
+       [
+        11.111601,
+        47.52083
+       ],
+       [
+        11.111642,
+        47.521222
+       ],
+       [
+        11.112201,
+        47.523322
+       ],
+       [
+        11.112445,
+        47.523792
+       ],
+       [
+        11.113269,
+        47.525076
+       ],
+       [
+        11.113522,
+        47.525634
+       ],
+       [
+        11.11434,
+        47.528143
+       ],
+       [
+        11.114553,
+        47.528949
+       ],
+       [
+        11.114648,
+        47.52951
+       ],
+       [
+        11.115434,
+        47.529572
+       ],
+       [
+        11.116477,
+        47.52974
+       ],
+       [
+        11.116331,
+        47.53019
+       ],
+       [
+        11.116214,
+        47.530964
+       ],
+       [
+        11.115209,
+        47.530917
+       ]
+      ]
+     }
+    },
+    {
+     "id": "loisach-garmisch-burgrain",
+     "tourId": "loisach-garmisch-farchant",
+     "label": "Loisach-Uferweg Garmisch – Burgrain",
+     "kind": "hike",
+     "shape": "point_to_point",
+     "start": {
+      "lat": 47.491505,
+      "lon": 11.096994
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 388,
+       "minutes": 6.6,
+       "inclinePercent": 0.8,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 388,
+       "toM": 775,
+       "minutes": 6.6,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": "paving_stones",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 775,
+       "toM": 1163,
+       "minutes": 6.6,
+       "inclinePercent": 0.9,
+       "ascentM": 0,
+       "surface": "unpaved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1163,
+       "toM": 1551,
+       "minutes": 6.6,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 4,
+       "fromM": 1551,
+       "toM": 1938,
+       "minutes": 6.6,
+       "inclinePercent": 1.3,
+       "ascentM": 0,
+       "surface": "unpaved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 5,
+       "fromM": 1938,
+       "toM": 2326,
+       "minutes": 6.6,
+       "inclinePercent": 0.3,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 6,
+       "fromM": 2326,
+       "toM": 2714,
+       "minutes": 6.6,
+       "inclinePercent": 0.6,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 7,
+       "fromM": 2714,
+       "toM": 3101,
+       "minutes": 6.6,
+       "inclinePercent": 1.0,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 8,
+       "fromM": 3101,
+       "toM": 3489,
+       "minutes": 6.6,
+       "inclinePercent": 0.9,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 9,
+       "fromM": 3489,
+       "toM": 3877,
+       "minutes": 6.6,
+       "inclinePercent": 1.0,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 10,
+       "fromM": 3877,
+       "toM": 4264,
+       "minutes": 6.6,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 11,
+       "fromM": 4264,
+       "toM": 4652,
+       "minutes": 7.1,
+       "inclinePercent": 1.9,
+       "ascentM": 4,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "loisach-garmisch-burgrain-x0",
+       "type": "bus_stop",
+       "name": "Garmisch-Partenkirchen",
+       "lat": 47.491541,
+       "lon": 11.097018,
+       "atM": 3,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x1",
+       "type": "parking",
+       "name": "Olympiastraße",
+       "lat": 47.491509,
+       "lon": 11.095647,
+       "atM": 199,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x2",
+       "type": "road",
+       "name": "Olympiastraße",
+       "lat": 47.492244,
+       "lon": 11.09431,
+       "atM": 318,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x3",
+       "type": "parking",
+       "name": "Olympiastraße",
+       "lat": 47.493538,
+       "lon": 11.09242,
+       "atM": 510,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x4",
+       "type": "parking",
+       "name": "Kongresshaus",
+       "lat": 47.49566,
+       "lon": 11.092154,
+       "atM": 684,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x5",
+       "type": "bus_stop",
+       "name": "Loisachbrücke",
+       "lat": 47.495392,
+       "lon": 11.088194,
+       "atM": 1026,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x6",
+       "type": "road",
+       "name": "Fürstenstraße",
+       "lat": 47.495504,
+       "lon": 11.088275,
+       "atM": 1051,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x7",
+       "type": "parking",
+       "name": "Wittelsbacher Park",
+       "lat": 47.497653,
+       "lon": 11.089951,
+       "atM": 1464,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x8",
+       "type": "road",
+       "name": "Längenwangstraße",
+       "lat": 47.498361,
+       "lon": 11.09109,
+       "atM": 1586,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x9",
+       "type": "parking",
+       "name": null,
+       "lat": 47.500032,
+       "lon": 11.096832,
+       "atM": 2251,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x10",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.511213,
+       "lon": 11.099197,
+       "atM": 3477,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x11",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.51187,
+       "lon": 11.100988,
+       "atM": 3631,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x12",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.51244,
+       "lon": 11.103219,
+       "atM": 3823,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x13",
+       "type": "road",
+       "name": "Loisachauen",
+       "lat": 47.512614,
+       "lon": 11.103067,
+       "atM": 3978,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x14",
+       "type": "road",
+       "name": "Schloßwaldstraße",
+       "lat": 47.515457,
+       "lon": 11.102717,
+       "atM": 4381,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "loisach-garmisch-burgrain-x15",
+       "type": "bus_stop",
+       "name": "Burgrain",
+       "lat": 47.516586,
+       "lon": 11.101111,
+       "atM": 4583,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "loisach-garmisch-burgrain-a0",
+       "type": "bench",
+       "lat": 47.496088,
+       "lon": 11.089587,
+       "atM": 1269
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a1",
+       "type": "bench",
+       "lat": 47.496065,
+       "lon": 11.08958,
+       "atM": 1267
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a2",
+       "type": "bench",
+       "lat": 47.496268,
+       "lon": 11.089659,
+       "atM": 1290
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a3",
+       "type": "bench",
+       "lat": 47.496606,
+       "lon": 11.089957,
+       "atM": 1333
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a4",
+       "type": "toilet",
+       "lat": 47.49553,
+       "lon": 11.090646,
+       "atM": 834
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a5",
+       "type": "bench",
+       "lat": 47.495656,
+       "lon": 11.08964,
+       "atM": 1221
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a6",
+       "type": "bench",
+       "lat": 47.495521,
+       "lon": 11.089545,
+       "atM": 1206
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a7",
+       "type": "bench",
+       "lat": 47.495471,
+       "lon": 11.089559,
+       "atM": 1200
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a8",
+       "type": "bench",
+       "lat": 47.49544,
+       "lon": 11.089569,
+       "atM": 1197
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a9",
+       "type": "bench",
+       "lat": 47.495341,
+       "lon": 11.090002,
+       "atM": 859
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a10",
+       "type": "bench",
+       "lat": 47.495015,
+       "lon": 11.090782,
+       "atM": 779
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a11",
+       "type": "bench",
+       "lat": 47.49508,
+       "lon": 11.090779,
+       "atM": 785
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a12",
+       "type": "bench",
+       "lat": 47.495059,
+       "lon": 11.090718,
+       "atM": 785
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a13",
+       "type": "bench",
+       "lat": 47.494811,
+       "lon": 11.090654,
+       "atM": 763
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a14",
+       "type": "bench",
+       "lat": 47.494811,
+       "lon": 11.090654,
+       "atM": 763
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a15",
+       "type": "bench",
+       "lat": 47.494881,
+       "lon": 11.092406,
+       "atM": 638
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a16",
+       "type": "bench",
+       "lat": 47.494869,
+       "lon": 11.092416,
+       "atM": 638
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a17",
+       "type": "toilet",
+       "lat": 47.494596,
+       "lon": 11.091409,
+       "atM": 708
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a18",
+       "type": "toilet",
+       "lat": 47.494868,
+       "lon": 11.091516,
+       "atM": 705
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a19",
+       "type": "bench",
+       "lat": 47.494941,
+       "lon": 11.091893,
+       "atM": 682
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a20",
+       "type": "bench",
+       "lat": 47.494924,
+       "lon": 11.091856,
+       "atM": 684
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a21",
+       "type": "bench",
+       "lat": 47.49498,
+       "lon": 11.092,
+       "atM": 676
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a22",
+       "type": "bench",
+       "lat": 47.494994,
+       "lon": 11.092043,
+       "atM": 674
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a23",
+       "type": "bench",
+       "lat": 47.495006,
+       "lon": 11.092087,
+       "atM": 671
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a24",
+       "type": "bench",
+       "lat": 47.496717,
+       "lon": 11.090163,
+       "atM": 1352
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a25",
+       "type": "toilet",
+       "lat": 47.514552,
+       "lon": 11.103707,
+       "atM": 4225
+      },
+      {
+       "id": "loisach-garmisch-burgrain-a26",
+       "type": "bench",
+       "lat": 47.51458,
+       "lon": 11.103892,
+       "atM": 4238
+      }
+     ],
+     "totalAscentM": 4,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        11.096994,
+        47.491505
+       ],
+       [
+        11.097038,
+        47.491518
+       ],
+       [
+        11.097079,
+        47.491453
+       ],
+       [
+        11.095384,
+        47.490957
+       ],
+       [
+        11.094802,
+        47.491917
+       ],
+       [
+        11.094082,
+        47.492361
+       ],
+       [
+        11.093376,
+        47.492973
+       ],
+       [
+        11.092947,
+        47.493598
+       ],
+       [
+        11.092514,
+        47.494379
+       ],
+       [
+        11.09238,
+        47.494744
+       ],
+       [
+        11.092183,
+        47.49472
+       ],
+       [
+        11.091791,
+        47.494821
+       ],
+       [
+        11.091423,
+        47.494846
+       ],
+       [
+        11.090793,
+        47.494829
+       ],
+       [
+        11.090316,
+        47.495412
+       ],
+       [
+        11.089568,
+        47.495317
+       ],
+       [
+        11.089115,
+        47.495696
+       ],
+       [
+        11.088601,
+        47.495637
+       ],
+       [
+        11.088059,
+        47.495429
+       ],
+       [
+        11.088275,
+        47.495504
+       ],
+       [
+        11.088601,
+        47.495637
+       ],
+       [
+        11.088883,
+        47.495687
+       ],
+       [
+        11.089115,
+        47.495696
+       ],
+       [
+        11.089442,
+        47.495386
+       ],
+       [
+        11.089568,
+        47.495317
+       ],
+       [
+        11.089682,
+        47.495331
+       ],
+       [
+        11.089588,
+        47.495473
+       ],
+       [
+        11.08957,
+        47.495623
+       ],
+       [
+        11.089629,
+        47.49592
+       ],
+       [
+        11.08959,
+        47.496019
+       ],
+       [
+        11.089617,
+        47.49612
+       ],
+       [
+        11.089904,
+        47.496527
+       ],
+       [
+        11.090276,
+        47.496742
+       ],
+       [
+        11.090186,
+        47.497078
+       ],
+       [
+        11.090324,
+        47.497061
+       ],
+       [
+        11.090561,
+        47.497165
+       ],
+       [
+        11.090571,
+        47.497226
+       ],
+       [
+        11.090412,
+        47.497424
+       ],
+       [
+        11.090625,
+        47.497536
+       ],
+       [
+        11.09075,
+        47.49782
+       ],
+       [
+        11.091013,
+        47.498204
+       ],
+       [
+        11.091113,
+        47.498251
+       ],
+       [
+        11.09109,
+        47.498361
+       ],
+       [
+        11.091151,
+        47.498462
+       ],
+       [
+        11.091943,
+        47.499521
+       ],
+       [
+        11.092089,
+        47.499891
+       ],
+       [
+        11.092116,
+        47.50102
+       ],
+       [
+        11.092294,
+        47.501174
+       ],
+       [
+        11.09247,
+        47.50127
+       ],
+       [
+        11.092633,
+        47.501264
+       ],
+       [
+        11.093488,
+        47.500738
+       ],
+       [
+        11.09425,
+        47.500615
+       ],
+       [
+        11.094575,
+        47.500716
+       ],
+       [
+        11.094987,
+        47.501065
+       ],
+       [
+        11.095088,
+        47.501093
+       ],
+       [
+        11.095376,
+        47.50101
+       ],
+       [
+        11.095676,
+        47.500773
+       ],
+       [
+        11.095846,
+        47.500894
+       ],
+       [
+        11.096364,
+        47.502609
+       ],
+       [
+        11.096295,
+        47.502933
+       ],
+       [
+        11.0964,
+        47.503261
+       ],
+       [
+        11.096639,
+        47.503555
+       ],
+       [
+        11.096746,
+        47.503925
+       ],
+       [
+        11.099161,
+        47.50862
+       ],
+       [
+        11.099661,
+        47.509363
+       ],
+       [
+        11.099637,
+        47.509594
+       ],
+       [
+        11.099484,
+        47.50965
+       ],
+       [
+        11.099539,
+        47.51007
+       ],
+       [
+        11.099474,
+        47.510194
+       ],
+       [
+        11.099277,
+        47.51031
+       ],
+       [
+        11.099205,
+        47.510418
+       ],
+       [
+        11.099197,
+        47.511213
+       ],
+       [
+        11.100159,
+        47.511648
+       ],
+       [
+        11.100696,
+        47.511808
+       ],
+       [
+        11.101299,
+        47.511925
+       ],
+       [
+        11.102288,
+        47.511933
+       ],
+       [
+        11.102619,
+        47.511986
+       ],
+       [
+        11.103219,
+        47.51244
+       ],
+       [
+        11.103724,
+        47.51309
+       ],
+       [
+        11.103067,
+        47.512614
+       ],
+       [
+        11.102661,
+        47.513039
+       ],
+       [
+        11.102808,
+        47.513119
+       ],
+       [
+        11.102891,
+        47.513247
+       ],
+       [
+        11.103018,
+        47.513297
+       ],
+       [
+        11.103346,
+        47.513802
+       ],
+       [
+        11.103711,
+        47.514242
+       ],
+       [
+        11.103748,
+        47.514334
+       ],
+       [
+        11.103699,
+        47.514485
+       ],
+       [
+        11.103882,
+        47.514596
+       ],
+       [
+        11.103879,
+        47.514814
+       ],
+       [
+        11.103531,
+        47.514866
+       ],
+       [
+        11.10331,
+        47.514993
+       ],
+       [
+        11.102293,
+        47.515814
+       ],
+       [
+        11.101847,
+        47.516392
+       ],
+       [
+        11.101568,
+        47.516304
+       ],
+       [
+        11.101276,
+        47.516697
+       ],
+       [
+        11.101196,
+        47.516673
+       ],
+       [
+        11.101109,
+        47.516817
+       ],
+       [
+        11.100809,
+        47.51672
+       ],
+       [
+        11.100903,
+        47.516584
+       ],
+       [
+        11.100786,
+        47.516548
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "staffelsee-murnau",
+   "name": "Staffelsee bei Murnau",
+   "regionId": "starnberg-garmisch",
+   "seasonNotes": "Uferweg zwischen Murnau, Seehausen und Rieden. Start am Bahnhof Murnau, Rückfahrt mit dem Bus.",
+   "verifiedAt": null,
+   "verifiedBy": null,
+   "isExample": false,
+   "routes": [
+    {
+     "id": "staffelsee-murnau-rieden",
+     "tourId": "staffelsee-murnau",
+     "label": "Staffelsee-Ufer Murnau – Seehausen – Rieden",
+     "kind": "hike",
+     "shape": "point_to_point",
+     "start": {
+      "lat": 47.682356,
+      "lon": 11.192821
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 414,
+       "minutes": 8.2,
+       "inclinePercent": 9.1,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 414,
+       "toM": 828,
+       "minutes": 7.9,
+       "inclinePercent": 8.6,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 828,
+       "toM": 1242,
+       "minutes": 9.0,
+       "inclinePercent": 7.2,
+       "ascentM": 19,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1242,
+       "toM": 1656,
+       "minutes": 7.1,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": null,
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 4,
+       "fromM": 1656,
+       "toM": 2070,
+       "minutes": 7.1,
+       "inclinePercent": 0.8,
+       "ascentM": 0,
+       "surface": null,
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 5,
+       "fromM": 2070,
+       "toM": 2485,
+       "minutes": 8.3,
+       "inclinePercent": 7.5,
+       "ascentM": 0,
+       "surface": null,
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 6,
+       "fromM": 2485,
+       "toM": 2899,
+       "minutes": 7.3,
+       "inclinePercent": 3.2,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 7,
+       "fromM": 2899,
+       "toM": 3313,
+       "minutes": 7.1,
+       "inclinePercent": 1.7,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 8,
+       "fromM": 3313,
+       "toM": 3727,
+       "minutes": 7.1,
+       "inclinePercent": 0.5,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 9,
+       "fromM": 3727,
+       "toM": 4141,
+       "minutes": 7.5,
+       "inclinePercent": 1.8,
+       "ascentM": 5,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 10,
+       "fromM": 4141,
+       "toM": 4555,
+       "minutes": 7.5,
+       "inclinePercent": 2.4,
+       "ascentM": 4,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 11,
+       "fromM": 4555,
+       "toM": 4969,
+       "minutes": 7.4,
+       "inclinePercent": 2.5,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 12,
+       "fromM": 4969,
+       "toM": 5383,
+       "minutes": 8.0,
+       "inclinePercent": 3.1,
+       "ascentM": 9,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "staffelsee-murnau-rieden-x0",
+       "type": "bus_stop",
+       "name": "Murnau",
+       "lat": 47.682276,
+       "lon": 11.192779,
+       "atM": 0,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x1",
+       "type": "bus_stop",
+       "name": "Murnau Strandbad",
+       "lat": 47.680813,
+       "lon": 11.188234,
+       "atM": 758,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x2",
+       "type": "road",
+       "name": "Seestraße",
+       "lat": 47.680999,
+       "lon": 11.188093,
+       "atM": 782,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x3",
+       "type": "road",
+       "name": "Auweg",
+       "lat": 47.681952,
+       "lon": 11.189048,
+       "atM": 976,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x4",
+       "type": "road",
+       "name": "Grandlweg",
+       "lat": 47.683394,
+       "lon": 11.18988,
+       "atM": 1212,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x5",
+       "type": "road",
+       "name": "Hohenbreitenweg",
+       "lat": 47.684924,
+       "lon": 11.189462,
+       "atM": 1396,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x6",
+       "type": "bus_stop",
+       "name": "Seehausen, Sonne",
+       "lat": 47.687604,
+       "lon": 11.188772,
+       "atM": 1712,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x7",
+       "type": "road",
+       "name": "Hohenbreitenweg",
+       "lat": 47.685621,
+       "lon": 11.189435,
+       "atM": 1950,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x8",
+       "type": "road",
+       "name": "Hohenbreitenweg",
+       "lat": 47.684255,
+       "lon": 11.189471,
+       "atM": 2102,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x9",
+       "type": "road",
+       "name": "Auweg",
+       "lat": 47.684073,
+       "lon": 11.187671,
+       "atM": 2297,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x10",
+       "type": "bus_stop",
+       "name": "Seehausen Burgweg",
+       "lat": 47.685001,
+       "lon": 11.185019,
+       "atM": 2507,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x11",
+       "type": "road",
+       "name": "Seestraße",
+       "lat": 47.686342,
+       "lon": 11.185874,
+       "atM": 2648,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x12",
+       "type": "parking",
+       "name": "Seestraße",
+       "lat": 47.688691,
+       "lon": 11.18547,
+       "atM": 2937,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x13",
+       "type": "bus_stop",
+       "name": "Seehausen, Schule",
+       "lat": 47.690183,
+       "lon": 11.185034,
+       "atM": 3142,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x14",
+       "type": "bus_stop",
+       "name": "Seehausen, Schule",
+       "lat": 47.689787,
+       "lon": 11.184871,
+       "atM": 3183,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x15",
+       "type": "road",
+       "name": "Dorfstraße",
+       "lat": 47.689498,
+       "lon": 11.183107,
+       "atM": 3323,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x16",
+       "type": "parking",
+       "name": null,
+       "lat": 47.689902,
+       "lon": 11.180373,
+       "atM": 3478,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x17",
+       "type": "parking",
+       "name": "Am Arnbach",
+       "lat": 47.691561,
+       "lon": 11.180773,
+       "atM": 3634,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x18",
+       "type": "road",
+       "name": "Rieden",
+       "lat": 47.703488,
+       "lon": 11.178864,
+       "atM": 5051,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-rieden-x19",
+       "type": "bus_stop",
+       "name": "Rieden (Staffelsee) Ort",
+       "lat": 47.704513,
+       "lon": 11.182467,
+       "atM": 5383,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "staffelsee-murnau-rieden-a0",
+       "type": "bench",
+       "lat": 47.704535,
+       "lon": 11.182627,
+       "atM": 5383
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a1",
+       "type": "bench",
+       "lat": 47.686506,
+       "lon": 11.185818,
+       "atM": 2666
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a2",
+       "type": "bench",
+       "lat": 47.688379,
+       "lon": 11.18454,
+       "atM": 2914
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a3",
+       "type": "bench",
+       "lat": 47.685387,
+       "lon": 11.185153,
+       "atM": 2525
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a4",
+       "type": "bench",
+       "lat": 47.679868,
+       "lon": 11.191381,
+       "atM": 442
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a5",
+       "type": "bench",
+       "lat": 47.680016,
+       "lon": 11.18951,
+       "atM": 586
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a6",
+       "type": "bench",
+       "lat": 47.682134,
+       "lon": 11.192904,
+       "atM": 5
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a7",
+       "type": "bench",
+       "lat": 47.68226,
+       "lon": 11.192905,
+       "atM": 6
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a8",
+       "type": "toilet",
+       "lat": 47.682245,
+       "lon": 11.19314,
+       "atM": 47
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a9",
+       "type": "bench",
+       "lat": 47.681958,
+       "lon": 11.193343,
+       "atM": 81
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a10",
+       "type": "bench",
+       "lat": 47.681076,
+       "lon": 11.193343,
+       "atM": 179
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a11",
+       "type": "bench",
+       "lat": 47.681117,
+       "lon": 11.19329,
+       "atM": 175
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a12",
+       "type": "bench",
+       "lat": 47.68036,
+       "lon": 11.19308,
+       "atM": 298
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a13",
+       "type": "bench",
+       "lat": 47.680378,
+       "lon": 11.193027,
+       "atM": 301
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a14",
+       "type": "bench",
+       "lat": 47.680177,
+       "lon": 11.193112,
+       "atM": 304
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a15",
+       "type": "bench",
+       "lat": 47.680242,
+       "lon": 11.193116,
+       "atM": 301
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a16",
+       "type": "bench",
+       "lat": 47.680278,
+       "lon": 11.193134,
+       "atM": 298
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a17",
+       "type": "bench",
+       "lat": 47.691769,
+       "lon": 11.181046,
+       "atM": 3647
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a18",
+       "type": "bench",
+       "lat": 47.696809,
+       "lon": 11.180607,
+       "atM": 4224
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a19",
+       "type": "bench",
+       "lat": 47.696721,
+       "lon": 11.180625,
+       "atM": 4214
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a20",
+       "type": "bench",
+       "lat": 47.696764,
+       "lon": 11.180617,
+       "atM": 4219
+      },
+      {
+       "id": "staffelsee-murnau-rieden-a21",
+       "type": "bench",
+       "lat": 47.699363,
+       "lon": 11.179935,
+       "atM": 4528
+      }
+     ],
+     "totalAscentM": 36,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        11.192821,
+        47.682356
+       ],
+       [
+        11.193272,
+        47.682375
+       ],
+       [
+        11.193341,
+        47.680972
+       ],
+       [
+        11.193536,
+        47.680886
+       ],
+       [
+        11.19364,
+        47.680504
+       ],
+       [
+        11.192773,
+        47.680206
+       ],
+       [
+        11.192017,
+        47.680059
+       ],
+       [
+        11.191866,
+        47.680091
+       ],
+       [
+        11.191574,
+        47.679926
+       ],
+       [
+        11.191176,
+        47.679805
+       ],
+       [
+        11.190373,
+        47.679921
+       ],
+       [
+        11.188526,
+        47.68
+       ],
+       [
+        11.188551,
+        47.680442
+       ],
+       [
+        11.188505,
+        47.680532
+       ],
+       [
+        11.188193,
+        47.680772
+       ],
+       [
+        11.188093,
+        47.680999
+       ],
+       [
+        11.188889,
+        47.680945
+       ],
+       [
+        11.18906,
+        47.680972
+       ],
+       [
+        11.189315,
+        47.681205
+       ],
+       [
+        11.189119,
+        47.681343
+       ],
+       [
+        11.189048,
+        47.681952
+       ],
+       [
+        11.188958,
+        47.682213
+       ],
+       [
+        11.190035,
+        47.682296
+       ],
+       [
+        11.190097,
+        47.682359
+       ],
+       [
+        11.18988,
+        47.683394
+       ],
+       [
+        11.189798,
+        47.683609
+       ],
+       [
+        11.189801,
+        47.684051
+       ],
+       [
+        11.189604,
+        47.684119
+       ],
+       [
+        11.189471,
+        47.684255
+       ],
+       [
+        11.189435,
+        47.685621
+       ],
+       [
+        11.189366,
+        47.686354
+       ],
+       [
+        11.189384,
+        47.686767
+       ],
+       [
+        11.18964,
+        47.687061
+       ],
+       [
+        11.189703,
+        47.687148
+       ],
+       [
+        11.189735,
+        47.6875
+       ],
+       [
+        11.189665,
+        47.687697
+       ],
+       [
+        11.189686,
+        47.687638
+       ],
+       [
+        11.189735,
+        47.6875
+       ],
+       [
+        11.189743,
+        47.6873
+       ],
+       [
+        11.189703,
+        47.687148
+       ],
+       [
+        11.189384,
+        47.686767
+       ],
+       [
+        11.189366,
+        47.686354
+       ],
+       [
+        11.189435,
+        47.685621
+       ],
+       [
+        11.189462,
+        47.684924
+       ],
+       [
+        11.189471,
+        47.684255
+       ],
+       [
+        11.189604,
+        47.684119
+       ],
+       [
+        11.189801,
+        47.684051
+       ],
+       [
+        11.188284,
+        47.68402
+       ],
+       [
+        11.187671,
+        47.684073
+       ],
+       [
+        11.186567,
+        47.684413
+       ],
+       [
+        11.185635,
+        47.684962
+       ],
+       [
+        11.185344,
+        47.685298
+       ],
+       [
+        11.185466,
+        47.685436
+       ],
+       [
+        11.185756,
+        47.685999
+       ],
+       [
+        11.185874,
+        47.686342
+       ],
+       [
+        11.185911,
+        47.686808
+       ],
+       [
+        11.185808,
+        47.687553
+       ],
+       [
+        11.185702,
+        47.687891
+       ],
+       [
+        11.185183,
+        47.688085
+       ],
+       [
+        11.184847,
+        47.688399
+       ],
+       [
+        11.184676,
+        47.689279
+       ],
+       [
+        11.184747,
+        47.689291
+       ],
+       [
+        11.184449,
+        47.689667
+       ],
+       [
+        11.184873,
+        47.689932
+       ],
+       [
+        11.184983,
+        47.690223
+       ],
+       [
+        11.184964,
+        47.690096
+       ],
+       [
+        11.184873,
+        47.689932
+       ],
+       [
+        11.184147,
+        47.689499
+       ],
+       [
+        11.183107,
+        47.689498
+       ],
+       [
+        11.18291,
+        47.689626
+       ],
+       [
+        11.182255,
+        47.689584
+       ],
+       [
+        11.181484,
+        47.690969
+       ],
+       [
+        11.180968,
+        47.692402
+       ],
+       [
+        11.181272,
+        47.692859
+       ],
+       [
+        11.181197,
+        47.69324
+       ],
+       [
+        11.181102,
+        47.694364
+       ],
+       [
+        11.1807,
+        47.696037
+       ],
+       [
+        11.180464,
+        47.697718
+       ],
+       [
+        11.180277,
+        47.697702
+       ],
+       [
+        11.179907,
+        47.69878
+       ],
+       [
+        11.179849,
+        47.699071
+       ],
+       [
+        11.179899,
+        47.699378
+       ],
+       [
+        11.179853,
+        47.699671
+       ],
+       [
+        11.17977,
+        47.699873
+       ],
+       [
+        11.179469,
+        47.700276
+       ],
+       [
+        11.179267,
+        47.700995
+       ],
+       [
+        11.179274,
+        47.701783
+       ],
+       [
+        11.178517,
+        47.702526
+       ],
+       [
+        11.178052,
+        47.702826
+       ],
+       [
+        11.178218,
+        47.703038
+       ],
+       [
+        11.178617,
+        47.703354
+       ],
+       [
+        11.178864,
+        47.703488
+       ],
+       [
+        11.179511,
+        47.703692
+       ],
+       [
+        11.180271,
+        47.703879
+       ],
+       [
+        11.181779,
+        47.703826
+       ],
+       [
+        11.182249,
+        47.703959
+       ],
+       [
+        11.182399,
+        47.704068
+       ],
+       [
+        11.182546,
+        47.704506
+       ]
+      ]
+     }
+    },
+    {
+     "id": "staffelsee-murnau-seehausen",
+     "tourId": "staffelsee-murnau",
+     "label": "Murnau – Strandbad – Seehausen",
+     "kind": "hike",
+     "shape": "point_to_point",
+     "start": {
+      "lat": 47.682356,
+      "lon": 11.192821
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 428,
+       "minutes": 8.5,
+       "inclinePercent": 9.3,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 428,
+       "toM": 856,
+       "minutes": 8.5,
+       "inclinePercent": 8.4,
+       "ascentM": 4,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 856,
+       "toM": 1284,
+       "minutes": 8.9,
+       "inclinePercent": 7.2,
+       "ascentM": 15,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1284,
+       "toM": 1712,
+       "minutes": 7.3,
+       "inclinePercent": 1.2,
+       "ascentM": 0,
+       "surface": null,
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "staffelsee-murnau-seehausen-x0",
+       "type": "bus_stop",
+       "name": "Murnau",
+       "lat": 47.682276,
+       "lon": 11.192779,
+       "atM": 0,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-x1",
+       "type": "bus_stop",
+       "name": "Murnau Strandbad",
+       "lat": 47.680813,
+       "lon": 11.188234,
+       "atM": 758,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-x2",
+       "type": "road",
+       "name": "Seestraße",
+       "lat": 47.680999,
+       "lon": 11.188093,
+       "atM": 782,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-x3",
+       "type": "road",
+       "name": "Auweg",
+       "lat": 47.681952,
+       "lon": 11.189048,
+       "atM": 976,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-x4",
+       "type": "road",
+       "name": "Grandlweg",
+       "lat": 47.683394,
+       "lon": 11.18988,
+       "atM": 1212,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-x5",
+       "type": "road",
+       "name": "Hohenbreitenweg",
+       "lat": 47.684924,
+       "lon": 11.189462,
+       "atM": 1396,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-x6",
+       "type": "bus_stop",
+       "name": "Seehausen, Sonne",
+       "lat": 47.687331,
+       "lon": 11.189386,
+       "atM": 1671,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "staffelsee-murnau-seehausen-a0",
+       "type": "bench",
+       "lat": 47.679868,
+       "lon": 11.191381,
+       "atM": 442
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a1",
+       "type": "bench",
+       "lat": 47.680016,
+       "lon": 11.18951,
+       "atM": 586
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a2",
+       "type": "bench",
+       "lat": 47.682134,
+       "lon": 11.192904,
+       "atM": 5
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a3",
+       "type": "bench",
+       "lat": 47.68226,
+       "lon": 11.192905,
+       "atM": 6
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a4",
+       "type": "toilet",
+       "lat": 47.682245,
+       "lon": 11.19314,
+       "atM": 47
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a5",
+       "type": "bench",
+       "lat": 47.681958,
+       "lon": 11.193343,
+       "atM": 81
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a6",
+       "type": "bench",
+       "lat": 47.681076,
+       "lon": 11.193343,
+       "atM": 179
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a7",
+       "type": "bench",
+       "lat": 47.681117,
+       "lon": 11.19329,
+       "atM": 175
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a8",
+       "type": "bench",
+       "lat": 47.68036,
+       "lon": 11.19308,
+       "atM": 298
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a9",
+       "type": "bench",
+       "lat": 47.680378,
+       "lon": 11.193027,
+       "atM": 301
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a10",
+       "type": "bench",
+       "lat": 47.680177,
+       "lon": 11.193112,
+       "atM": 304
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a11",
+       "type": "bench",
+       "lat": 47.680242,
+       "lon": 11.193116,
+       "atM": 301
+      },
+      {
+       "id": "staffelsee-murnau-seehausen-a12",
+       "type": "bench",
+       "lat": 47.680278,
+       "lon": 11.193134,
+       "atM": 298
+      }
+     ],
+     "totalAscentM": 20,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        11.192821,
+        47.682356
+       ],
+       [
+        11.193272,
+        47.682375
+       ],
+       [
+        11.193341,
+        47.680972
+       ],
+       [
+        11.193536,
+        47.680886
+       ],
+       [
+        11.19364,
+        47.680504
+       ],
+       [
+        11.192773,
+        47.680206
+       ],
+       [
+        11.192017,
+        47.680059
+       ],
+       [
+        11.191866,
+        47.680091
+       ],
+       [
+        11.191574,
+        47.679926
+       ],
+       [
+        11.191176,
+        47.679805
+       ],
+       [
+        11.190373,
+        47.679921
+       ],
+       [
+        11.188526,
+        47.68
+       ],
+       [
+        11.188551,
+        47.680442
+       ],
+       [
+        11.188505,
+        47.680532
+       ],
+       [
+        11.188193,
+        47.680772
+       ],
+       [
+        11.188093,
+        47.680999
+       ],
+       [
+        11.188889,
+        47.680945
+       ],
+       [
+        11.18906,
+        47.680972
+       ],
+       [
+        11.189315,
+        47.681205
+       ],
+       [
+        11.189119,
+        47.681343
+       ],
+       [
+        11.189048,
+        47.681952
+       ],
+       [
+        11.188958,
+        47.682213
+       ],
+       [
+        11.190035,
+        47.682296
+       ],
+       [
+        11.190097,
+        47.682359
+       ],
+       [
+        11.18988,
+        47.683394
+       ],
+       [
+        11.189798,
+        47.683609
+       ],
+       [
+        11.189801,
+        47.684051
+       ],
+       [
+        11.189604,
+        47.684119
+       ],
+       [
+        11.189471,
+        47.684255
+       ],
+       [
+        11.189435,
+        47.685621
+       ],
+       [
+        11.189366,
+        47.686354
+       ],
+       [
+        11.189384,
+        47.686767
+       ],
+       [
+        11.189703,
+        47.687148
+       ],
+       [
+        11.189735,
+        47.6875
+       ],
+       [
+        11.189665,
+        47.687697
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
    "id": "eibsee-grainau",
    "name": "Eibsee bei Grainau",
    "regionId": "starnberg-garmisch",

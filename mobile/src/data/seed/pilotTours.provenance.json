@@ -192,6 +192,456 @@
    }
   ]
  },
+ "loisach-garmisch-farchant": {
+  "distanceM": 6936,
+  "totalDescentM": 4,
+  "minEleM": 670,
+  "maxEleM": 704,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "residential",
+   "residential",
+   "residential",
+   "footway",
+   "track",
+   "track",
+   "track",
+   "track",
+   "service",
+   "unclassified",
+   "track",
+   "residential",
+   "footway",
+   "residential",
+   "residential",
+   "residential",
+   "residential"
+  ],
+  "exitSources": [
+   {
+    "atM": 3,
+    "osmClass": "railway_station",
+    "offRouteM": 3
+   },
+   {
+    "atM": 199,
+    "osmClass": "parking",
+    "offRouteM": 41
+   },
+   {
+    "atM": 318,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 510,
+    "osmClass": "parking",
+    "offRouteM": 40
+   },
+   {
+    "atM": 684,
+    "osmClass": "parking",
+    "offRouteM": 97
+   },
+   {
+    "atM": 1026,
+    "osmClass": "bus_stop",
+    "offRouteM": 8
+   },
+   {
+    "atM": 1051,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1464,
+    "osmClass": "parking",
+    "offRouteM": 43
+   },
+   {
+    "atM": 1586,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2251,
+    "osmClass": "parking",
+    "offRouteM": 119
+   },
+   {
+    "atM": 3477,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3631,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3823,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3978,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 4381,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 4687,
+    "osmClass": "parking",
+    "offRouteM": 30
+   },
+   {
+    "atM": 4726,
+    "osmClass": "bus_stop",
+    "offRouteM": 35
+   },
+   {
+    "atM": 4915,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 5167,
+    "osmClass": "bus_stop",
+    "offRouteM": 2
+   },
+   {
+    "atM": 5321,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 5619,
+    "osmClass": "parking",
+    "offRouteM": 12
+   },
+   {
+    "atM": 5639,
+    "osmClass": "parking",
+    "offRouteM": 45
+   },
+   {
+    "atM": 5801,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 5959,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 6139,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 6309,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 6577,
+    "osmClass": "bus_stop",
+    "offRouteM": 33
+   },
+   {
+    "atM": 6766,
+    "osmClass": "parking",
+    "offRouteM": 13
+   },
+   {
+    "atM": 6936,
+    "osmClass": "railway_station",
+    "offRouteM": 33
+   }
+  ]
+ },
+ "loisach-garmisch-burgrain": {
+  "distanceM": 4652,
+  "totalDescentM": 0,
+  "minEleM": 681,
+  "maxEleM": 704,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "residential",
+   "residential",
+   "residential",
+   "footway",
+   "track",
+   "track",
+   "track",
+   "track",
+   "service",
+   "unclassified",
+   "footway",
+   "track"
+  ],
+  "exitSources": [
+   {
+    "atM": 3,
+    "osmClass": "railway_station",
+    "offRouteM": 3
+   },
+   {
+    "atM": 199,
+    "osmClass": "parking",
+    "offRouteM": 41
+   },
+   {
+    "atM": 318,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 510,
+    "osmClass": "parking",
+    "offRouteM": 40
+   },
+   {
+    "atM": 684,
+    "osmClass": "parking",
+    "offRouteM": 97
+   },
+   {
+    "atM": 1026,
+    "osmClass": "bus_stop",
+    "offRouteM": 8
+   },
+   {
+    "atM": 1051,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1464,
+    "osmClass": "parking",
+    "offRouteM": 43
+   },
+   {
+    "atM": 1586,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2251,
+    "osmClass": "parking",
+    "offRouteM": 119
+   },
+   {
+    "atM": 3477,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3631,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3823,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3978,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 4381,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 4583,
+    "osmClass": "bus_stop",
+    "offRouteM": 12
+   }
+  ]
+ },
+ "staffelsee-murnau-rieden": {
+  "distanceM": 5383,
+  "totalDescentM": 62,
+  "minEleM": 653,
+  "maxEleM": 691,
+  "forestShareLandCover": 0.29,
+  "segmentHighway": [
+   "path",
+   "footway",
+   "residential",
+   "residential",
+   "residential",
+   "residential",
+   "residential",
+   "residential",
+   "track",
+   "footway",
+   "footway",
+   "track",
+   "residential"
+  ],
+  "exitSources": [
+   {
+    "atM": 0,
+    "osmClass": "railway_station",
+    "offRouteM": 9
+   },
+   {
+    "atM": 758,
+    "osmClass": "bus_stop",
+    "offRouteM": 5
+   },
+   {
+    "atM": 782,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 976,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1212,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1396,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1712,
+    "osmClass": "bus_stop",
+    "offRouteM": 68
+   },
+   {
+    "atM": 1950,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2102,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2297,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2507,
+    "osmClass": "bus_stop",
+    "offRouteM": 37
+   },
+   {
+    "atM": 2648,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2937,
+    "osmClass": "parking",
+    "offRouteM": 52
+   },
+   {
+    "atM": 3142,
+    "osmClass": "bus_stop",
+    "offRouteM": 4
+   },
+   {
+    "atM": 3183,
+    "osmClass": "bus_stop",
+    "offRouteM": 11
+   },
+   {
+    "atM": 3323,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3478,
+    "osmClass": "parking",
+    "offRouteM": 118
+   },
+   {
+    "atM": 3634,
+    "osmClass": "parking",
+    "offRouteM": 35
+   },
+   {
+    "atM": 5051,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 5383,
+    "osmClass": "bus_stop",
+    "offRouteM": 6
+   }
+  ]
+ },
+ "staffelsee-murnau-seehausen": {
+  "distanceM": 1712,
+  "totalDescentM": 33,
+  "minEleM": 655,
+  "maxEleM": 691,
+  "forestShareLandCover": 0.69,
+  "segmentHighway": [
+   "path",
+   "footway",
+   "residential",
+   "residential"
+  ],
+  "exitSources": [
+   {
+    "atM": 0,
+    "osmClass": "railway_station",
+    "offRouteM": 9
+   },
+   {
+    "atM": 758,
+    "osmClass": "bus_stop",
+    "offRouteM": 5
+   },
+   {
+    "atM": 782,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 976,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1212,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1396,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1671,
+    "osmClass": "bus_stop",
+    "offRouteM": 27
+   }
+  ]
+ },
  "eibsee-runde": {
   "distanceM": 7152,
   "totalDescentM": 96,

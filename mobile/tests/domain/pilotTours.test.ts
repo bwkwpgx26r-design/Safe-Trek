@@ -8,9 +8,15 @@ import { baseInput, profile } from './fixtures';
 const tours = seed.tours as unknown as Tour[];
 
 describe('Pilot-Touren (OSM-Daten, nicht vor Ort geprüft)', () => {
-  it('enthält Osterseen und Eibsee mit je drei Varianten', () => {
-    expect(tours.map((t) => t.id)).toEqual(['osterseen-iffeldorf', 'eibsee-grainau']);
-    for (const t of tours) expect(t.routes).toHaveLength(3);
+  it('enthält Osterseen, Loisach, Staffelsee und Eibsee', () => {
+    expect(tours.map((t) => t.id)).toEqual(['osterseen-iffeldorf', 'loisach-garmisch-farchant', 'staffelsee-murnau', 'eibsee-grainau']);
+    for (const t of tours) expect(t.routes.length).toBeGreaterThanOrEqual(2);
+  });
+
+  it('Loisach und Staffelsee erfüllen die strengste Ausstiegsregel für 30 Minuten', () => {
+    for (const id of ['loisach-garmisch-farchant', 'staffelsee-murnau']) {
+      for (const r of tours.find((t) => t.id === id)!.routes) expect(maxExitGapMinutes(r)).toBeLessThanOrEqual(30);
+    }
   });
 
   it('Segmente sind lückenlos, vollständig und haben positive Gehzeit', () => {
@@ -25,7 +31,7 @@ describe('Pilot-Touren (OSM-Daten, nicht vor Ort geprüft)', () => {
   });
 
   it('Eibsee-Runde fällt wegen fehlender Ausstiege unterwegs durch (über 45 min ohne Ausstieg)', () => {
-    const runde = tours[1].routes.find((r) => r.id === 'eibsee-runde')!;
+    const runde = tours.find((t) => t.id === 'eibsee-grainau')!.routes.find((r) => r.id === 'eibsee-runde')!;
     expect(maxExitGapMinutes(runde)).toBeGreaterThan(45);
   });
 
