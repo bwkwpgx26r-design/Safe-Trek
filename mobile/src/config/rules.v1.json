@@ -1,0 +1,85 @@
+{
+  "_kommentar": "SafeTrek Regel-Konfiguration. ALLE Schwellenwerte sind vorläufig und MÜSSEN mit Fachleuten (Bergwacht, Physiotherapie/Sportwissenschaft, Wanderführer) validiert werden. Änderungen erhöhen 'version'.",
+  "version": "1.0.0",
+
+  "dayFactor": {
+    "_kommentar": "Aus drei 1–5-Antworten wird ein Wert zwischen min und max. Mischung aus Mittelwert und schwächster Antwort, damit eine sehr niedrige Antwort deutlich zählt. TODO: mit Fachleuten validieren.",
+    "min": 0.4,
+    "max": 1.0,
+    "weightMean": 0.5,
+    "weightMinimum": 0.5,
+    "preferShorterMultiplier": 0.8
+  },
+
+  "profileDefaults": {
+    "_kommentar": "Vorsichtige Standardwerte für 'weiß ich nicht'. TODO: mit Fachleuten validieren.",
+    "comfortWalkMinutes": 60,
+    "maxAscentMeters": 150,
+    "maxInclinePercent": 10,
+    "pauseEveryMinutes": 30,
+    "pauseDurationMinutes": 10,
+    "needsSeating": true,
+    "needsToilet": false,
+    "heatSensitivity": 2,
+    "exitDistancePreference": 1,
+    "companionMode": "alone"
+  },
+
+  "variants": {
+    "_kommentar": "Anteil von effectiveMinutes, den die Gehzeit inklusive Pausen höchstens erreichen darf. TODO: mit Fachleuten validieren.",
+    "A": 0.9,
+    "B": 0.7,
+    "C": 0.4,
+    "allowNatureSpotForC": true
+  },
+
+  "exitDistanceMinutes": {
+    "_kommentar": "exitDistancePreference 1/2/3 → maximaler Abstand zwischen zwei Ausstiegen in Gehminuten.",
+    "1": 15,
+    "2": 30,
+    "3": 45
+  },
+
+  "weather": {
+    "_kommentar": "TODO: mit Fachleuten (z. B. Bergwacht) validieren.",
+    "thunderProbabilityPercent": 30,
+    "heatTemperatureC": 28,
+    "heatTemperatureSensitiveC": 25,
+    "gustKmh": 60,
+    "maxAgeMinutes": 180,
+    "heatSuggestedLatestStart": "09:00"
+  },
+
+  "timing": {
+    "_kommentar": "Späteste Ankunft = Sonnenuntergang minus Puffer. Umkehrzeit = spätestens Tourmitte + Spielraum, aber nie später als späteste Ankunft minus halbe Tourdauer.",
+    "sunsetBufferMinutes": 60,
+    "turnaroundSlackMinutes": 10,
+    "midwayCheck": true
+  },
+
+  "tourData": {
+    "_kommentar": "Tourdaten älter als maxAgeDays erzeugen einen Unsicherheitshinweis.",
+    "maxAgeDays": 365
+  },
+
+  "ranking": {
+    "_kommentar": "Gewichte für die Reihenfolge innerhalb einer Variante. Kein Ausschlusskriterium.",
+    "fitWeight": 1.0,
+    "shadeWeightWhenHot": 0.6,
+    "seatingWeight": 0.3,
+    "toiletWeight": 0.3,
+    "staleDataPenalty": 0.2,
+    "benchesPerHourForSeating": 1
+  },
+
+  "packing": {
+    "_kommentar": "Packlisten-Regeln. TODO: mit Fachleuten validieren.",
+    "waterLitersPerHour": 0.5,
+    "waterMinimumLiters": 0.5,
+    "waterRoundingLiters": 0.25,
+    "snackFromMinutes": 90,
+    "rainFromPrecipitationPercent": 30,
+    "warmLayerBelowC": 12,
+    "sunProtectionFromC": 20
+  }
+}
