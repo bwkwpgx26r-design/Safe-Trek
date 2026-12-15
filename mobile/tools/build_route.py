@@ -9,6 +9,8 @@ from PIL import Image
 WALK = {'path','footway','track','service','residential','unclassified','living_street','pedestrian','cycleway','steps','tertiary'}
 PENALTY = {'tertiary': 4.0, 'unclassified': 1.6, 'service': 1.1, 'residential': 1.2, 'steps': 3.0}
 M_LAT = 111_320.0
+OSM = os.environ.get('OSM_DIR', 'osm-cache')
+TILES = os.environ.get('TILES_DIR', 'tiles-cache'); os.makedirs(TILES, exist_ok=True)
 
 def m_lon(lat): return 111_320.0 * math.cos(math.radians(lat))
 def dist(a, b):
@@ -23,7 +25,7 @@ def elev(lon, lat, z=14):
     x, y = int(xf), int(yf)
     key = (z, x, y)
     if key not in _tiles:
-        fn = f'/home/user/tiles/{z}_{x}_{y}.png'
+        fn = f'{TILES}/{z}_{x}_{y}.png'
         if not os.path.exists(fn):
             urllib.request.urlretrieve(f'https://elevation-tiles-prod.s3.amazonaws.com/terrarium/{z}/{x}/{y}.png', fn)
         _tiles[key] = Image.open(fn).convert('RGB')
@@ -38,7 +40,7 @@ def elev(lon, lat, z=14):
 
 # ---------- Graph ----------
 def load_graph(area):
-    rows = pq.read_table(f'/home/user/osm/{area}_seg.parquet').to_pylist()
+    rows = pq.read_table(f'{OSM}/{area}_seg.parquet').to_pylist()
     G = nx.Graph()
     for r in rows:
         if r['class'] not in WALK: continue
@@ -110,7 +112,7 @@ def build(area, spec):
     # Abschnitte à ~ spec['segment_m']
     seg_m = spec.get('segment_m', 400)
     n = max(1, round(total / seg_m)); bounds = [total * i / n for i in range(n + 1)]
-    cover = [wkb.loads(r['geometry']) for r in pq.read_table(f'/home/user/osm/{area}_cover.parquet').to_pylist() if r['subtype'] in ('forest',)]
+    cover = [wkb.loads(r['geometry']) for r in pq.read_table(f'{OSM}/{area}_cover.parquet').to_pylist() if r['subtype'] in ('forest',)]
     tree = STRtree(cover)
     def shaded(pt):
         p = Point(pt); return any(cover[i].contains(p) for i in tree.query(p))
@@ -143,7 +145,7 @@ def build(area, spec):
                          'exposed': False, 'shaded': None, 'forestShareLandCover': round(sum(sh) / len(sh), 2)})
         up_total += up; down_total += down
     # POIs
-    infra = pq.read_table(f'/home/user/osm/{area}_infra.parquet').to_pylist()
+    infra = pq.read_table(f'{OSM}/{area}_infra.parquet').to_pylist()
     def proj(pt):
         best = None
         for i, (a, b) in enumerate(zip(path, path[1:])):

@@ -1,4 +1,5 @@
-import json, sys
+import json, os, sys
+OSM = os.environ.get('OSM_DIR', 'osm-cache')
 src = {
  'osterseen': {'id': 'osterseen-iffeldorf', 'name': 'Osterseen bei Iffeldorf',
    'seasonNotes': 'Wiesen-, Wald- und Moorwege. Der direkte Uferpfad am Fohnsee ist wurzelig (laut öffentlicher Tourenbeschreibung). Baden nur an ausgewiesenen Badestellen.'},
@@ -7,7 +8,7 @@ src = {
 }
 tours = []; prov = {}
 for area, meta in src.items():
-    routes = json.load(open(f'/home/user/osm/{area}_routes.json'))
+    routes = json.load(open(f'{OSM}/{area}_routes.json'))
     out = []
     for i, r in enumerate(routes):
         prov[r['id']] = {'distanceM': r['distanceM'], 'totalDescentM': r['totalDescentM'], 'minEleM': r['minEleM'], 'maxEleM': r['maxEleM'],
