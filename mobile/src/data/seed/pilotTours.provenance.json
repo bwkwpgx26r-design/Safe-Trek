@@ -1,0 +1,277 @@
+{
+ "osterseen-fohnsee-runde": {
+  "distanceM": 4482,
+  "totalDescentM": 17,
+  "minEleM": 589,
+  "maxEleM": 605,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "track",
+   "track",
+   "path",
+   "path",
+   "track",
+   "path",
+   "path",
+   "path",
+   "unclassified",
+   "residential",
+   "residential"
+  ],
+  "exitSources": [
+   {
+    "atM": 58,
+    "osmClass": "parking",
+    "offRouteM": 51
+   },
+   {
+    "atM": 2831,
+    "osmClass": "parking",
+    "offRouteM": 55
+   },
+   {
+    "atM": 3243,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3403,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3557,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 3718,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 4018,
+    "osmClass": "parking",
+    "offRouteM": 98
+   },
+   {
+    "atM": 4174,
+    "osmClass": "bus_stop",
+    "offRouteM": 62
+   },
+   {
+    "atM": 4248,
+    "osmClass": "parking",
+    "offRouteM": 31
+   },
+   {
+    "atM": 4469,
+    "osmClass": "parking",
+    "offRouteM": 44
+   }
+  ]
+ },
+ "osterseen-waldhaus": {
+  "distanceM": 3321,
+  "totalDescentM": 9,
+  "minEleM": 595,
+  "maxEleM": 603,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "residential",
+   "residential",
+   "unclassified",
+   "path",
+   "path",
+   "unclassified",
+   "residential",
+   "residential"
+  ],
+  "exitSources": [
+   {
+    "atM": 0,
+    "osmClass": "parking",
+    "offRouteM": 76
+   },
+   {
+    "atM": 156,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 307,
+    "osmClass": "living_street",
+    "offRouteM": 0
+   },
+   {
+    "atM": 585,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 735,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 898,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1055,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1215,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 1671,
+    "osmClass": "parking",
+    "offRouteM": 55
+   },
+   {
+    "atM": 2083,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2243,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2397,
+    "osmClass": "unclassified",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2558,
+    "osmClass": "residential",
+    "offRouteM": 0
+   },
+   {
+    "atM": 2857,
+    "osmClass": "parking",
+    "offRouteM": 98
+   },
+   {
+    "atM": 3014,
+    "osmClass": "bus_stop",
+    "offRouteM": 62
+   },
+   {
+    "atM": 3088,
+    "osmClass": "parking",
+    "offRouteM": 31
+   },
+   {
+    "atM": 3189,
+    "osmClass": "residential",
+    "offRouteM": 0
+   }
+  ]
+ },
+ "osterseen-alpenblick": {
+  "distanceM": 17,
+  "totalDescentM": 0,
+  "minEleM": 605,
+  "maxEleM": 605,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "residential"
+  ],
+  "exitSources": [
+   {
+    "atM": 0,
+    "osmClass": "bus_stop",
+    "offRouteM": 91
+   }
+  ]
+ },
+ "eibsee-runde": {
+  "distanceM": 7152,
+  "totalDescentM": 96,
+  "minEleM": 978,
+  "maxEleM": 1027,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "footway",
+   "footway",
+   "footway",
+   "footway",
+   "footway",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "track",
+   "service"
+  ],
+  "exitSources": [
+   {
+    "atM": 1,
+    "osmClass": "bus_stop",
+    "offRouteM": 3
+   },
+   {
+    "atM": 7140,
+    "osmClass": "bus_stop",
+    "offRouteM": 3
+   }
+  ]
+ },
+ "eibsee-nordufer": {
+  "distanceM": 1405,
+  "totalDescentM": 18,
+  "minEleM": 980,
+  "maxEleM": 1001,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "footway",
+   "footway",
+   "footway",
+   "footway"
+  ],
+  "exitSources": [
+   {
+    "atM": 1404,
+    "osmClass": "bus_stop",
+    "offRouteM": 3
+   }
+  ]
+ },
+ "eibsee-aussicht": {
+  "distanceM": 862,
+  "totalDescentM": 9,
+  "minEleM": 979,
+  "maxEleM": 989,
+  "forestShareLandCover": 1.0,
+  "segmentHighway": [
+   "service",
+   "service"
+  ],
+  "exitSources": [
+   {
+    "atM": 0,
+    "osmClass": "bus_stop",
+    "offRouteM": 3
+   },
+   {
+    "atM": 806,
+    "osmClass": "parking",
+    "offRouteM": 30
+   }
+  ]
+ }
+}

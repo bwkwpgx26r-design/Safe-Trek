@@ -1,0 +1,8 @@
+[
+ {"id":"eibsee-runde","label":"Große Runde um den See","shape":"loop",
+  "waypoints":[[10.9910,47.4574],[10.9800,47.4622],[10.9605,47.4590],[10.9700,47.4512],[10.9850,47.4548],[10.9910,47.4574]]},
+ {"id":"eibsee-nordufer","label":"Am Nordufer ein Stück hin und zurück","shape":"out_and_back",
+  "waypoints":[[10.9910,47.4574],[10.9872,47.4612],[10.9910,47.4574]]},
+ {"id":"eibsee-aussicht","label":"Kurzer Uferweg zum Aussichtspunkt","shape":"out_and_back","kind":"nature_spot",
+  "waypoints":[[10.9910,47.4574],[10.9862,47.4558],[10.9910,47.4574]]}
+]

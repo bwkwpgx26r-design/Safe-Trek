@@ -1,0 +1,8 @@
+[
+ {"id":"osterseen-fohnsee-runde","label":"Fohnsee-Runde über die Blaue Gumpe","shape":"loop",
+  "waypoints":[[11.3150,47.7715],[11.3070,47.7778],[11.3090,47.7822],[11.3172,47.7798],[11.3150,47.7715]]},
+ {"id":"osterseen-waldhaus","label":"Kurze Runde zum Fohnsee-Ufer","shape":"loop",
+  "waypoints":[[11.3150,47.7715],[11.3172,47.7798],[11.3192,47.7718],[11.3150,47.7715]]},
+ {"id":"osterseen-alpenblick","label":"Aussichtspunkt Alpenpanorama","shape":"out_and_back","kind":"nature_spot",
+  "waypoints":[[11.3223,47.7714],[11.32266,47.77136],[11.3223,47.7714]]}
+]

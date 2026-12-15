@@ -1,0 +1,3580 @@
+{
+ "_quelle": "Wege, Belag, Haltestellen, Parkplätze, Bänke, Toiletten: OpenStreetMap über Overture Maps (Release 2026-11-18, ODbL, © OpenStreetMap-Mitwirkende). Höhen: AWS Terrain Tiles (u. a. EU-DEM/SRTM), geglättet. NICHT vor Ort geprüft.",
+ "erzeugtAm": "2026-12-15",
+ "tours": [
+  {
+   "id": "osterseen-iffeldorf",
+   "name": "Osterseen bei Iffeldorf",
+   "regionId": "starnberg-garmisch",
+   "seasonNotes": "Wiesen-, Wald- und Moorwege. Der direkte Uferpfad am Fohnsee ist wurzelig (laut öffentlicher Tourenbeschreibung). Baden nur an ausgewiesenen Badestellen.",
+   "verifiedAt": null,
+   "verifiedBy": null,
+   "isExample": false,
+   "routes": [
+    {
+     "id": "osterseen-fohnsee-runde",
+     "tourId": "osterseen-iffeldorf",
+     "label": "Fohnsee-Runde über die Blaue Gumpe",
+     "kind": "hike",
+     "shape": "loop",
+     "start": {
+      "lat": 47.771598,
+      "lon": 11.315205
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 407,
+       "minutes": 7.0,
+       "inclinePercent": 1.8,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 407,
+       "toM": 815,
+       "minutes": 7.0,
+       "inclinePercent": 1.3,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 815,
+       "toM": 1222,
+       "minutes": 7.0,
+       "inclinePercent": 1.5,
+       "ascentM": 0,
+       "surface": "dirt",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1222,
+       "toM": 1630,
+       "minutes": 7.5,
+       "inclinePercent": 4.4,
+       "ascentM": 5,
+       "surface": "dirt",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 4,
+       "fromM": 1630,
+       "toM": 2037,
+       "minutes": 7.4,
+       "inclinePercent": 3.5,
+       "ascentM": 4,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 5,
+       "fromM": 2037,
+       "toM": 2444,
+       "minutes": 7.5,
+       "inclinePercent": 4.0,
+       "ascentM": 0,
+       "surface": "unpaved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 6,
+       "fromM": 2444,
+       "toM": 2852,
+       "minutes": 7.8,
+       "inclinePercent": 2.7,
+       "ascentM": 9,
+       "surface": null,
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 7,
+       "fromM": 2852,
+       "toM": 3259,
+       "minutes": 7.2,
+       "inclinePercent": 3.0,
+       "ascentM": 0,
+       "surface": "dirt",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 8,
+       "fromM": 3259,
+       "toM": 3667,
+       "minutes": 7.0,
+       "inclinePercent": 1.7,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 9,
+       "fromM": 3667,
+       "toM": 4074,
+       "minutes": 7.2,
+       "inclinePercent": 1.8,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 10,
+       "fromM": 4074,
+       "toM": 4482,
+       "minutes": 7.0,
+       "inclinePercent": 3.8,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "osterseen-fohnsee-runde-x0",
+       "type": "parking",
+       "name": "Parkplatz Jägergasse",
+       "lat": 47.772267,
+       "lon": 11.31538,
+       "atM": 58,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x1",
+       "type": "parking",
+       "name": "Fohnsee",
+       "lat": 47.779677,
+       "lon": 11.316741,
+       "atM": 2831,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x2",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.77737,
+       "lon": 11.317911,
+       "atM": 3243,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x3",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.776662,
+       "lon": 11.319742,
+       "atM": 3403,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x4",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.775356,
+       "lon": 11.320386,
+       "atM": 3557,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x5",
+       "type": "road",
+       "name": "Osterseenstraße",
+       "lat": 47.773999,
+       "lon": 11.320672,
+       "atM": 3718,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x6",
+       "type": "parking",
+       "name": "Osterseenstraße",
+       "lat": 47.771104,
+       "lon": 11.320003,
+       "atM": 4018,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x7",
+       "type": "bus_stop",
+       "name": "Iffeldorf, Schule",
+       "lat": 47.770958,
+       "lon": 11.318924,
+       "atM": 4174,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x8",
+       "type": "parking",
+       "name": "St.-Vitus-Platz",
+       "lat": 47.770649,
+       "lon": 11.318,
+       "atM": 4248,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-fohnsee-runde-x9",
+       "type": "parking",
+       "name": "Jägergasse",
+       "lat": 47.771879,
+       "lon": 11.31567,
+       "atM": 4469,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "osterseen-fohnsee-runde-a0",
+       "type": "bench",
+       "lat": 47.774592,
+       "lon": 11.309866,
+       "atM": 541
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a1",
+       "type": "bench",
+       "lat": 47.775198,
+       "lon": 11.308492,
+       "atM": 667
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a2",
+       "type": "bench",
+       "lat": 47.77784,
+       "lon": 11.307226,
+       "atM": 1079
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a3",
+       "type": "bench",
+       "lat": 47.776834,
+       "lon": 11.306411,
+       "atM": 914
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a4",
+       "type": "bench",
+       "lat": 47.771913,
+       "lon": 11.319564,
+       "atM": 4015
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a5",
+       "type": "bench",
+       "lat": 47.771924,
+       "lon": 11.319615,
+       "atM": 4011
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a6",
+       "type": "bench",
+       "lat": 47.775307,
+       "lon": 11.320464,
+       "atM": 3565
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a7",
+       "type": "toilet",
+       "lat": 47.779607,
+       "lon": 11.317195,
+       "atM": 2854
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a8",
+       "type": "bench",
+       "lat": 47.777357,
+       "lon": 11.31776,
+       "atM": 3243
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a9",
+       "type": "bench",
+       "lat": 47.782908,
+       "lon": 11.31459,
+       "atM": 2358
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a10",
+       "type": "bench",
+       "lat": 47.772212,
+       "lon": 11.314831,
+       "atM": 76
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a11",
+       "type": "toilet",
+       "lat": 47.771848,
+       "lon": 11.315129,
+       "atM": 27
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a12",
+       "type": "bench",
+       "lat": 47.770923,
+       "lon": 11.317462,
+       "atM": 4223
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a13",
+       "type": "bench",
+       "lat": 47.770951,
+       "lon": 11.317462,
+       "atM": 4223
+      },
+      {
+       "id": "osterseen-fohnsee-runde-a14",
+       "type": "bench",
+       "lat": 47.77098,
+       "lon": 11.317598,
+       "atM": 4215
+      }
+     ],
+     "totalAscentM": 18,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        11.315205,
+        47.771598
+       ],
+       [
+        11.314763,
+        47.772068
+       ],
+       [
+        11.314564,
+        47.77252
+       ],
+       [
+        11.31433,
+        47.77278
+       ],
+       [
+        11.313349,
+        47.773278
+       ],
+       [
+        11.312593,
+        47.773596
+       ],
+       [
+        11.312204,
+        47.773836
+       ],
+       [
+        11.310468,
+        47.774343
+       ],
+       [
+        11.309422,
+        47.77485
+       ],
+       [
+        11.308535,
+        47.775133
+       ],
+       [
+        11.307802,
+        47.775853
+       ],
+       [
+        11.307484,
+        47.776034
+       ],
+       [
+        11.306922,
+        47.776215
+       ],
+       [
+        11.306741,
+        47.776361
+       ],
+       [
+        11.306454,
+        47.776754
+       ],
+       [
+        11.306305,
+        47.776847
+       ],
+       [
+        11.306407,
+        47.777128
+       ],
+       [
+        11.307106,
+        47.77742
+       ],
+       [
+        11.307242,
+        47.777552
+       ],
+       [
+        11.307272,
+        47.777746
+       ],
+       [
+        11.307162,
+        47.777757
+       ],
+       [
+        11.307272,
+        47.777746
+       ],
+       [
+        11.307758,
+        47.778276
+       ],
+       [
+        11.308124,
+        47.778876
+       ],
+       [
+        11.308277,
+        47.779384
+       ],
+       [
+        11.308254,
+        47.779713
+       ],
+       [
+        11.30815,
+        47.7799
+       ],
+       [
+        11.307576,
+        47.780421
+       ],
+       [
+        11.307445,
+        47.780625
+       ],
+       [
+        11.307418,
+        47.780811
+       ],
+       [
+        11.307532,
+        47.781104
+       ],
+       [
+        11.308016,
+        47.781524
+       ],
+       [
+        11.308174,
+        47.781566
+       ],
+       [
+        11.308209,
+        47.781675
+       ],
+       [
+        11.308478,
+        47.78194
+       ],
+       [
+        11.308893,
+        47.782152
+       ],
+       [
+        11.309181,
+        47.782526
+       ],
+       [
+        11.309699,
+        47.783034
+       ],
+       [
+        11.310327,
+        47.784145
+       ],
+       [
+        11.311019,
+        47.784706
+       ],
+       [
+        11.31124,
+        47.784823
+       ],
+       [
+        11.311715,
+        47.784911
+       ],
+       [
+        11.312069,
+        47.78488
+       ],
+       [
+        11.312292,
+        47.784752
+       ],
+       [
+        11.312428,
+        47.784606
+       ],
+       [
+        11.312597,
+        47.784309
+       ],
+       [
+        11.313244,
+        47.783526
+       ],
+       [
+        11.313823,
+        47.783381
+       ],
+       [
+        11.314159,
+        47.783216
+       ],
+       [
+        11.314657,
+        47.782804
+       ],
+       [
+        11.315052,
+        47.782797
+       ],
+       [
+        11.315769,
+        47.782482
+       ],
+       [
+        11.316149,
+        47.782201
+       ],
+       [
+        11.316232,
+        47.782068
+       ],
+       [
+        11.316261,
+        47.781834
+       ],
+       [
+        11.316444,
+        47.781687
+       ],
+       [
+        11.316887,
+        47.781602
+       ],
+       [
+        11.317236,
+        47.781407
+       ],
+       [
+        11.317402,
+        47.781216
+       ],
+       [
+        11.317568,
+        47.781227
+       ],
+       [
+        11.317692,
+        47.781054
+       ],
+       [
+        11.317638,
+        47.780816
+       ],
+       [
+        11.317367,
+        47.780346
+       ],
+       [
+        11.317334,
+        47.779984
+       ],
+       [
+        11.317751,
+        47.779436
+       ],
+       [
+        11.317812,
+        47.77928
+       ],
+       [
+        11.317939,
+        47.77919
+       ],
+       [
+        11.318245,
+        47.779093
+       ],
+       [
+        11.318677,
+        47.779055
+       ],
+       [
+        11.319115,
+        47.779152
+       ],
+       [
+        11.318634,
+        47.7789
+       ],
+       [
+        11.31842,
+        47.778701
+       ],
+       [
+        11.318345,
+        47.778571
+       ],
+       [
+        11.318329,
+        47.778301
+       ],
+       [
+        11.318152,
+        47.778034
+       ],
+       [
+        11.318017,
+        47.777522
+       ],
+       [
+        11.317911,
+        47.77737
+       ],
+       [
+        11.31871,
+        47.777135
+       ],
+       [
+        11.319443,
+        47.776858
+       ],
+       [
+        11.319609,
+        47.776779
+       ],
+       [
+        11.319899,
+        47.776475
+       ],
+       [
+        11.320436,
+        47.775284
+       ],
+       [
+        11.320264,
+        47.774693
+       ],
+       [
+        11.320277,
+        47.774512
+       ],
+       [
+        11.320449,
+        47.774209
+       ],
+       [
+        11.32097,
+        47.773643
+       ],
+       [
+        11.320994,
+        47.772966
+       ],
+       [
+        11.320879,
+        47.77273
+       ],
+       [
+        11.320827,
+        47.772464
+       ],
+       [
+        11.320505,
+        47.772443
+       ],
+       [
+        11.320097,
+        47.772099
+       ],
+       [
+        11.318663,
+        47.771685
+       ],
+       [
+        11.318372,
+        47.771552
+       ],
+       [
+        11.318145,
+        47.771254
+       ],
+       [
+        11.318108,
+        47.77105
+       ],
+       [
+        11.317836,
+        47.770942
+       ],
+       [
+        11.317512,
+        47.770897
+       ],
+       [
+        11.317592,
+        47.770731
+       ],
+       [
+        11.317578,
+        47.770653
+       ],
+       [
+        11.31679,
+        47.770722
+       ],
+       [
+        11.315703,
+        47.770997
+       ],
+       [
+        11.315478,
+        47.771171
+       ],
+       [
+        11.31535,
+        47.771542
+       ],
+       [
+        11.315205,
+        47.771598
+       ]
+      ]
+     }
+    },
+    {
+     "id": "osterseen-waldhaus",
+     "tourId": "osterseen-iffeldorf",
+     "label": "Kurze Runde zum Fohnsee-Ufer",
+     "kind": "hike",
+     "shape": "loop",
+     "start": {
+      "lat": 47.771598,
+      "lon": 11.315205
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 415,
+       "minutes": 7.1,
+       "inclinePercent": 2.6,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 415,
+       "toM": 830,
+       "minutes": 7.1,
+       "inclinePercent": 1.8,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 830,
+       "toM": 1245,
+       "minutes": 7.1,
+       "inclinePercent": 1.7,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1245,
+       "toM": 1661,
+       "minutes": 7.6,
+       "inclinePercent": 3.0,
+       "ascentM": 4,
+       "surface": "dirt",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 4,
+       "fromM": 1661,
+       "toM": 2076,
+       "minutes": 7.4,
+       "inclinePercent": 3.0,
+       "ascentM": 0,
+       "surface": "dirt",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 5,
+       "fromM": 2076,
+       "toM": 2491,
+       "minutes": 7.1,
+       "inclinePercent": 1.7,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 6,
+       "fromM": 2491,
+       "toM": 2906,
+       "minutes": 7.4,
+       "inclinePercent": 1.8,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 7,
+       "fromM": 2906,
+       "toM": 3321,
+       "minutes": 7.1,
+       "inclinePercent": 3.1,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "osterseen-waldhaus-x0",
+       "type": "parking",
+       "name": "Parkplatz Jägergasse",
+       "lat": 47.772267,
+       "lon": 11.31538,
+       "atM": 0,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x1",
+       "type": "road",
+       "name": "Jägergasse",
+       "lat": 47.770777,
+       "lon": 11.316619,
+       "atM": 156,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x2",
+       "type": "road",
+       "name": "St.-Vitus-Platz",
+       "lat": 47.77105,
+       "lon": 11.318108,
+       "atM": 307,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x3",
+       "type": "road",
+       "name": "Osterseenstraße",
+       "lat": 47.772464,
+       "lon": 11.320827,
+       "atM": 585,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x4",
+       "type": "road",
+       "name": "Osterseenstraße",
+       "lat": 47.773786,
+       "lon": 11.320875,
+       "atM": 735,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x5",
+       "type": "road",
+       "name": "Osterseenstraße",
+       "lat": 47.775121,
+       "lon": 11.320414,
+       "atM": 898,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x6",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.776475,
+       "lon": 11.319899,
+       "atM": 1055,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x7",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.777298,
+       "lon": 11.318211,
+       "atM": 1215,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x8",
+       "type": "parking",
+       "name": "Fohnsee",
+       "lat": 47.779677,
+       "lon": 11.316741,
+       "atM": 1671,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x9",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.77737,
+       "lon": 11.317911,
+       "atM": 2083,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x10",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.776662,
+       "lon": 11.319742,
+       "atM": 2243,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x11",
+       "type": "road",
+       "name": "Fohnseeweg",
+       "lat": 47.775356,
+       "lon": 11.320386,
+       "atM": 2397,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x12",
+       "type": "road",
+       "name": "Osterseenstraße",
+       "lat": 47.773999,
+       "lon": 11.320672,
+       "atM": 2558,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x13",
+       "type": "parking",
+       "name": "Osterseenstraße",
+       "lat": 47.771104,
+       "lon": 11.320003,
+       "atM": 2857,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x14",
+       "type": "bus_stop",
+       "name": "Iffeldorf, Schule",
+       "lat": 47.770958,
+       "lon": 11.318924,
+       "atM": 3014,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x15",
+       "type": "parking",
+       "name": "St.-Vitus-Platz",
+       "lat": 47.770649,
+       "lon": 11.318,
+       "atM": 3088,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "osterseen-waldhaus-x16",
+       "type": "road",
+       "name": "Jägergasse",
+       "lat": 47.770845,
+       "lon": 11.316323,
+       "atM": 3189,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "osterseen-waldhaus-a0",
+       "type": "bench",
+       "lat": 47.771913,
+       "lon": 11.319564,
+       "atM": 2855
+      },
+      {
+       "id": "osterseen-waldhaus-a1",
+       "type": "bench",
+       "lat": 47.771924,
+       "lon": 11.319615,
+       "atM": 2851
+      },
+      {
+       "id": "osterseen-waldhaus-a2",
+       "type": "bench",
+       "lat": 47.775307,
+       "lon": 11.320464,
+       "atM": 2404
+      },
+      {
+       "id": "osterseen-waldhaus-a3",
+       "type": "toilet",
+       "lat": 47.779607,
+       "lon": 11.317195,
+       "atM": 1693
+      },
+      {
+       "id": "osterseen-waldhaus-a4",
+       "type": "bench",
+       "lat": 47.777357,
+       "lon": 11.31776,
+       "atM": 2083
+      },
+      {
+       "id": "osterseen-waldhaus-a5",
+       "type": "toilet",
+       "lat": 47.771848,
+       "lon": 11.315129,
+       "atM": 0
+      },
+      {
+       "id": "osterseen-waldhaus-a6",
+       "type": "bench",
+       "lat": 47.770923,
+       "lon": 11.317462,
+       "atM": 3063
+      },
+      {
+       "id": "osterseen-waldhaus-a7",
+       "type": "bench",
+       "lat": 47.770951,
+       "lon": 11.317462,
+       "atM": 3063
+      },
+      {
+       "id": "osterseen-waldhaus-a8",
+       "type": "bench",
+       "lat": 47.77098,
+       "lon": 11.317598,
+       "atM": 3055
+      }
+     ],
+     "totalAscentM": 4,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        11.315205,
+        47.771598
+       ],
+       [
+        11.31535,
+        47.771542
+       ],
+       [
+        11.315356,
+        47.771445
+       ],
+       [
+        11.315428,
+        47.771341
+       ],
+       [
+        11.315469,
+        47.771273
+       ],
+       [
+        11.315478,
+        47.771171
+       ],
+       [
+        11.315703,
+        47.770997
+       ],
+       [
+        11.31589,
+        47.770929
+       ],
+       [
+        11.31679,
+        47.770722
+       ],
+       [
+        11.317007,
+        47.770685
+       ],
+       [
+        11.317578,
+        47.770653
+       ],
+       [
+        11.317592,
+        47.770731
+       ],
+       [
+        11.317512,
+        47.770897
+       ],
+       [
+        11.317836,
+        47.770942
+       ],
+       [
+        11.318108,
+        47.77105
+       ],
+       [
+        11.318145,
+        47.771254
+       ],
+       [
+        11.318231,
+        47.771414
+       ],
+       [
+        11.318372,
+        47.771552
+       ],
+       [
+        11.318663,
+        47.771685
+       ],
+       [
+        11.320097,
+        47.772099
+       ],
+       [
+        11.320208,
+        47.772171
+       ],
+       [
+        11.320505,
+        47.772443
+       ],
+       [
+        11.320827,
+        47.772464
+       ],
+       [
+        11.320879,
+        47.77273
+       ],
+       [
+        11.320994,
+        47.772966
+       ],
+       [
+        11.32097,
+        47.773643
+       ],
+       [
+        11.320449,
+        47.774209
+       ],
+       [
+        11.320277,
+        47.774512
+       ],
+       [
+        11.320264,
+        47.774693
+       ],
+       [
+        11.320279,
+        47.774766
+       ],
+       [
+        11.320372,
+        47.774985
+       ],
+       [
+        11.320414,
+        47.775121
+       ],
+       [
+        11.320436,
+        47.775284
+       ],
+       [
+        11.320386,
+        47.775356
+       ],
+       [
+        11.320024,
+        47.776272
+       ],
+       [
+        11.319899,
+        47.776475
+       ],
+       [
+        11.319609,
+        47.776779
+       ],
+       [
+        11.319443,
+        47.776858
+       ],
+       [
+        11.31871,
+        47.777135
+       ],
+       [
+        11.317911,
+        47.77737
+       ],
+       [
+        11.318017,
+        47.777522
+       ],
+       [
+        11.318082,
+        47.777742
+       ],
+       [
+        11.318152,
+        47.778034
+       ],
+       [
+        11.318243,
+        47.778182
+       ],
+       [
+        11.318329,
+        47.778301
+       ],
+       [
+        11.318366,
+        47.778485
+       ],
+       [
+        11.318345,
+        47.778571
+       ],
+       [
+        11.31842,
+        47.778701
+       ],
+       [
+        11.318634,
+        47.7789
+       ],
+       [
+        11.319115,
+        47.779152
+       ],
+       [
+        11.318677,
+        47.779055
+       ],
+       [
+        11.318245,
+        47.779093
+       ],
+       [
+        11.317939,
+        47.77919
+       ],
+       [
+        11.317812,
+        47.77928
+       ],
+       [
+        11.317751,
+        47.779436
+       ],
+       [
+        11.317334,
+        47.779984
+       ],
+       [
+        11.317713,
+        47.779479
+       ],
+       [
+        11.317751,
+        47.779436
+       ],
+       [
+        11.317812,
+        47.77928
+       ],
+       [
+        11.317939,
+        47.77919
+       ],
+       [
+        11.318245,
+        47.779093
+       ],
+       [
+        11.318677,
+        47.779055
+       ],
+       [
+        11.319115,
+        47.779152
+       ],
+       [
+        11.318758,
+        47.778943
+       ],
+       [
+        11.318634,
+        47.7789
+       ],
+       [
+        11.318457,
+        47.778755
+       ],
+       [
+        11.31842,
+        47.778701
+       ],
+       [
+        11.318382,
+        47.77864
+       ],
+       [
+        11.318345,
+        47.778571
+       ],
+       [
+        11.318329,
+        47.778301
+       ],
+       [
+        11.318152,
+        47.778034
+       ],
+       [
+        11.318017,
+        47.777522
+       ],
+       [
+        11.31798,
+        47.777447
+       ],
+       [
+        11.317911,
+        47.77737
+       ],
+       [
+        11.318107,
+        47.77733
+       ],
+       [
+        11.31871,
+        47.777135
+       ],
+       [
+        11.319207,
+        47.776954
+       ],
+       [
+        11.319443,
+        47.776858
+       ],
+       [
+        11.319609,
+        47.776779
+       ],
+       [
+        11.319742,
+        47.776662
+       ],
+       [
+        11.319899,
+        47.776475
+       ],
+       [
+        11.320024,
+        47.776272
+       ],
+       [
+        11.320436,
+        47.775284
+       ],
+       [
+        11.320439,
+        47.775231
+       ],
+       [
+        11.320414,
+        47.775121
+       ],
+       [
+        11.320279,
+        47.774766
+       ],
+       [
+        11.320264,
+        47.774693
+       ],
+       [
+        11.320263,
+        47.774593
+       ],
+       [
+        11.320277,
+        47.774512
+       ],
+       [
+        11.320325,
+        47.774401
+       ],
+       [
+        11.320449,
+        47.774209
+       ],
+       [
+        11.320875,
+        47.773786
+       ],
+       [
+        11.32097,
+        47.773643
+       ],
+       [
+        11.321,
+        47.773419
+       ],
+       [
+        11.320994,
+        47.772966
+       ],
+       [
+        11.320879,
+        47.77273
+       ],
+       [
+        11.320849,
+        47.772599
+       ],
+       [
+        11.320827,
+        47.772464
+       ],
+       [
+        11.32064,
+        47.772472
+       ],
+       [
+        11.320505,
+        47.772443
+       ],
+       [
+        11.320097,
+        47.772099
+       ],
+       [
+        11.319898,
+        47.772024
+       ],
+       [
+        11.318663,
+        47.771685
+       ],
+       [
+        11.31845,
+        47.771595
+       ],
+       [
+        11.318372,
+        47.771552
+       ],
+       [
+        11.318145,
+        47.771254
+       ],
+       [
+        11.318123,
+        47.771202
+       ],
+       [
+        11.318108,
+        47.77105
+       ],
+       [
+        11.318044,
+        47.771003
+       ],
+       [
+        11.317836,
+        47.770942
+       ],
+       [
+        11.317512,
+        47.770897
+       ],
+       [
+        11.317592,
+        47.770731
+       ],
+       [
+        11.317578,
+        47.770653
+       ],
+       [
+        11.31679,
+        47.770722
+       ],
+       [
+        11.315703,
+        47.770997
+       ],
+       [
+        11.315593,
+        47.771054
+       ],
+       [
+        11.315478,
+        47.771171
+       ],
+       [
+        11.315485,
+        47.771222
+       ],
+       [
+        11.315469,
+        47.771273
+       ],
+       [
+        11.315356,
+        47.771445
+       ],
+       [
+        11.315349,
+        47.771479
+       ],
+       [
+        11.31535,
+        47.771542
+       ],
+       [
+        11.315295,
+        47.771554
+       ],
+       [
+        11.315205,
+        47.771598
+       ]
+      ]
+     }
+    },
+    {
+     "id": "osterseen-alpenblick",
+     "tourId": "osterseen-iffeldorf",
+     "label": "Aussichtspunkt Alpenpanorama",
+     "kind": "nature_spot",
+     "shape": "out_and_back",
+     "start": {
+      "lat": 47.77145,
+      "lon": 11.322652
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 17,
+       "minutes": 1.0,
+       "inclinePercent": 0.0,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "osterseen-alpenblick-x0",
+       "type": "bus_stop",
+       "name": "Iffeldorf, Staltacher Straße",
+       "lat": 47.772093,
+       "lon": 11.323399,
+       "atM": 0,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "osterseen-alpenblick-a0",
+       "type": "bench",
+       "lat": 47.771371,
+       "lon": 11.322675,
+       "atM": 8
+      },
+      {
+       "id": "osterseen-alpenblick-a1",
+       "type": "bench",
+       "lat": 47.771378,
+       "lon": 11.322632,
+       "atM": 5
+      }
+     ],
+     "totalAscentM": 0,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        11.322652,
+        47.77145
+       ],
+       [
+        11.322722,
+        47.77139
+       ],
+       [
+        11.322652,
+        47.77145
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "eibsee-grainau",
+   "name": "Eibsee bei Grainau",
+   "regionId": "starnberg-garmisch",
+   "seasonNotes": "Gut ausgebauter Schotterweg (laut öffentlichen Tourenbeschreibungen). Parkplatz gebührenpflichtig, an vollen Tagen sehr belebt. Im Winter teils glatt.",
+   "verifiedAt": null,
+   "verifiedBy": null,
+   "isExample": false,
+   "routes": [
+    {
+     "id": "eibsee-runde",
+     "tourId": "eibsee-grainau",
+     "label": "Große Runde um den See",
+     "kind": "hike",
+     "shape": "loop",
+     "start": {
+      "lat": 47.457418,
+      "lon": 10.990982
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 397,
+       "minutes": 7.7,
+       "inclinePercent": 7.5,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 397,
+       "toM": 795,
+       "minutes": 6.8,
+       "inclinePercent": 2.8,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 795,
+       "toM": 1192,
+       "minutes": 6.8,
+       "inclinePercent": 3.1,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1192,
+       "toM": 1589,
+       "minutes": 8.1,
+       "inclinePercent": 11.7,
+       "ascentM": 13,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 4,
+       "fromM": 1589,
+       "toM": 1987,
+       "minutes": 8.4,
+       "inclinePercent": 12.1,
+       "ascentM": 13,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 5,
+       "fromM": 1987,
+       "toM": 2384,
+       "minutes": 7.8,
+       "inclinePercent": 5.4,
+       "ascentM": 4,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 6,
+       "fromM": 2384,
+       "toM": 2781,
+       "minutes": 7.5,
+       "inclinePercent": 6.3,
+       "ascentM": 5,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 7,
+       "fromM": 2781,
+       "toM": 3179,
+       "minutes": 7.4,
+       "inclinePercent": 8.0,
+       "ascentM": 6,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 8,
+       "fromM": 3179,
+       "toM": 3576,
+       "minutes": 7.9,
+       "inclinePercent": 8.3,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 9,
+       "fromM": 3576,
+       "toM": 3973,
+       "minutes": 6.8,
+       "inclinePercent": 3.2,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 10,
+       "fromM": 3973,
+       "toM": 4371,
+       "minutes": 8.5,
+       "inclinePercent": 9.8,
+       "ascentM": 14,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 11,
+       "fromM": 4371,
+       "toM": 4768,
+       "minutes": 8.8,
+       "inclinePercent": 9.0,
+       "ascentM": 20,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 12,
+       "fromM": 4768,
+       "toM": 5165,
+       "minutes": 7.3,
+       "inclinePercent": 5.9,
+       "ascentM": 5,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 13,
+       "fromM": 5165,
+       "toM": 5562,
+       "minutes": 9.2,
+       "inclinePercent": 13.2,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 14,
+       "fromM": 5562,
+       "toM": 5960,
+       "minutes": 6.8,
+       "inclinePercent": 1.4,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 15,
+       "fromM": 5960,
+       "toM": 6357,
+       "minutes": 6.8,
+       "inclinePercent": 0.2,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 16,
+       "fromM": 6357,
+       "toM": 6754,
+       "minutes": 6.8,
+       "inclinePercent": 0.4,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 17,
+       "fromM": 6754,
+       "toM": 7152,
+       "minutes": 7.7,
+       "inclinePercent": 3.9,
+       "ascentM": 9,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "eibsee-runde-x0",
+       "type": "bus_stop",
+       "name": "Eibsee",
+       "lat": 47.457401,
+       "lon": 10.991009,
+       "atM": 1,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "eibsee-runde-x1",
+       "type": "bus_stop",
+       "name": "Eibsee",
+       "lat": 47.457369,
+       "lon": 10.990836,
+       "atM": 7140,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "eibsee-runde-a0",
+       "type": "bench",
+       "lat": 47.461738,
+       "lon": 10.972406,
+       "atM": 1886
+      },
+      {
+       "id": "eibsee-runde-a1",
+       "type": "bench",
+       "lat": 47.462088,
+       "lon": 10.977073,
+       "atM": 1505
+      },
+      {
+       "id": "eibsee-runde-a2",
+       "type": "bench",
+       "lat": 47.462473,
+       "lon": 10.968044,
+       "atM": 2244
+      },
+      {
+       "id": "eibsee-runde-a3",
+       "type": "bench",
+       "lat": 47.461955,
+       "lon": 10.96969,
+       "atM": 2104
+      },
+      {
+       "id": "eibsee-runde-a4",
+       "type": "bench",
+       "lat": 47.461213,
+       "lon": 10.961299,
+       "atM": 2872
+      },
+      {
+       "id": "eibsee-runde-a5",
+       "type": "bench",
+       "lat": 47.462144,
+       "lon": 10.96203,
+       "atM": 2755
+      },
+      {
+       "id": "eibsee-runde-a6",
+       "type": "bench",
+       "lat": 47.461635,
+       "lon": 10.958996,
+       "atM": 3054
+      },
+      {
+       "id": "eibsee-runde-a7",
+       "type": "bench",
+       "lat": 47.460843,
+       "lon": 10.957554,
+       "atM": 3312
+      },
+      {
+       "id": "eibsee-runde-a8",
+       "type": "bench",
+       "lat": 47.461462,
+       "lon": 10.956874,
+       "atM": 3215
+      },
+      {
+       "id": "eibsee-runde-a9",
+       "type": "bench",
+       "lat": 47.451985,
+       "lon": 10.967591,
+       "atM": 4629
+      },
+      {
+       "id": "eibsee-runde-a10",
+       "type": "bench",
+       "lat": 47.453566,
+       "lon": 10.965233,
+       "atM": 4366
+      },
+      {
+       "id": "eibsee-runde-a11",
+       "type": "bench",
+       "lat": 47.453172,
+       "lon": 10.965615,
+       "atM": 4417
+      },
+      {
+       "id": "eibsee-runde-a12",
+       "type": "bench",
+       "lat": 47.456027,
+       "lon": 10.962745,
+       "atM": 4017
+      },
+      {
+       "id": "eibsee-runde-a13",
+       "type": "bench",
+       "lat": 47.455992,
+       "lon": 10.962764,
+       "atM": 4020
+      },
+      {
+       "id": "eibsee-runde-a14",
+       "type": "bench",
+       "lat": 47.45693,
+       "lon": 10.961488,
+       "atM": 3870
+      },
+      {
+       "id": "eibsee-runde-a15",
+       "type": "bench",
+       "lat": 47.454113,
+       "lon": 10.981262,
+       "atM": 6037
+      },
+      {
+       "id": "eibsee-runde-a16",
+       "type": "toilet",
+       "lat": 47.452146,
+       "lon": 10.979562,
+       "atM": 5747
+      },
+      {
+       "id": "eibsee-runde-a17",
+       "type": "bench",
+       "lat": 47.452809,
+       "lon": 10.979436,
+       "atM": 5819
+      },
+      {
+       "id": "eibsee-runde-a18",
+       "type": "bench",
+       "lat": 47.452731,
+       "lon": 10.979388,
+       "atM": 5811
+      },
+      {
+       "id": "eibsee-runde-a19",
+       "type": "bench",
+       "lat": 47.453196,
+       "lon": 10.979562,
+       "atM": 5862
+      },
+      {
+       "id": "eibsee-runde-a20",
+       "type": "bench",
+       "lat": 47.453421,
+       "lon": 10.979853,
+       "atM": 5894
+      },
+      {
+       "id": "eibsee-runde-a21",
+       "type": "bench",
+       "lat": 47.451214,
+       "lon": 10.974354,
+       "atM": 5325
+      },
+      {
+       "id": "eibsee-runde-a22",
+       "type": "bench",
+       "lat": 47.451352,
+       "lon": 10.972801,
+       "atM": 5206
+      },
+      {
+       "id": "eibsee-runde-a23",
+       "type": "bench",
+       "lat": 47.454724,
+       "lon": 10.983363,
+       "atM": 6422
+      },
+      {
+       "id": "eibsee-runde-a24",
+       "type": "toilet",
+       "lat": 47.456122,
+       "lon": 10.987901,
+       "atM": 6862
+      },
+      {
+       "id": "eibsee-runde-a25",
+       "type": "toilet",
+       "lat": 47.456849,
+       "lon": 10.989164,
+       "atM": 6988
+      },
+      {
+       "id": "eibsee-runde-a26",
+       "type": "bench",
+       "lat": 47.457354,
+       "lon": 10.990702,
+       "atM": 7130
+      },
+      {
+       "id": "eibsee-runde-a27",
+       "type": "bench",
+       "lat": 47.457359,
+       "lon": 10.990745,
+       "atM": 7133
+      },
+      {
+       "id": "eibsee-runde-a28",
+       "type": "bench",
+       "lat": 47.457365,
+       "lon": 10.990791,
+       "atM": 7137
+      },
+      {
+       "id": "eibsee-runde-a29",
+       "type": "bench",
+       "lat": 47.457381,
+       "lon": 10.99087,
+       "atM": 7143
+      },
+      {
+       "id": "eibsee-runde-a30",
+       "type": "bench",
+       "lat": 47.457391,
+       "lon": 10.990921,
+       "atM": 7147
+      },
+      {
+       "id": "eibsee-runde-a31",
+       "type": "bench",
+       "lat": 47.4574,
+       "lon": 10.990967,
+       "atM": 7150
+      },
+      {
+       "id": "eibsee-runde-a32",
+       "type": "bench",
+       "lat": 47.457211,
+       "lon": 10.990807,
+       "atM": 7135
+      },
+      {
+       "id": "eibsee-runde-a33",
+       "type": "bench",
+       "lat": 47.457188,
+       "lon": 10.990891,
+       "atM": 7139
+      },
+      {
+       "id": "eibsee-runde-a34",
+       "type": "bench",
+       "lat": 47.457159,
+       "lon": 10.990813,
+       "atM": 7134
+      },
+      {
+       "id": "eibsee-runde-a35",
+       "type": "bench",
+       "lat": 47.457148,
+       "lon": 10.990843,
+       "atM": 7136
+      },
+      {
+       "id": "eibsee-runde-a36",
+       "type": "toilet",
+       "lat": 47.457947,
+       "lon": 10.991977,
+       "atM": 98
+      },
+      {
+       "id": "eibsee-runde-a37",
+       "type": "bench",
+       "lat": 47.459613,
+       "lon": 10.989501,
+       "atM": 383
+      },
+      {
+       "id": "eibsee-runde-a38",
+       "type": "bench",
+       "lat": 47.460964,
+       "lon": 10.988024,
+       "atM": 580
+      },
+      {
+       "id": "eibsee-runde-a39",
+       "type": "bench",
+       "lat": 47.460376,
+       "lon": 10.988613,
+       "atM": 493
+      }
+     ],
+     "totalAscentM": 89,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        10.990982,
+        47.457418
+       ],
+       [
+        10.991747,
+        47.45753
+       ],
+       [
+        10.991783,
+        47.457569
+       ],
+       [
+        10.991705,
+        47.457864
+       ],
+       [
+        10.991546,
+        47.457966
+       ],
+       [
+        10.990638,
+        47.458185
+       ],
+       [
+        10.990318,
+        47.458309
+       ],
+       [
+        10.989832,
+        47.458596
+       ],
+       [
+        10.989795,
+        47.459266
+       ],
+       [
+        10.989431,
+        47.45959
+       ],
+       [
+        10.989245,
+        47.45991
+       ],
+       [
+        10.988507,
+        47.460418
+       ],
+       [
+        10.988376,
+        47.460579
+       ],
+       [
+        10.988216,
+        47.460954
+       ],
+       [
+        10.988144,
+        47.460981
+       ],
+       [
+        10.986927,
+        47.460628
+       ],
+       [
+        10.98651,
+        47.460611
+       ],
+       [
+        10.985653,
+        47.460736
+       ],
+       [
+        10.985221,
+        47.460889
+       ],
+       [
+        10.984857,
+        47.460944
+       ],
+       [
+        10.984613,
+        47.460884
+       ],
+       [
+        10.984306,
+        47.460534
+       ],
+       [
+        10.983552,
+        47.460422
+       ],
+       [
+        10.983227,
+        47.460502
+       ],
+       [
+        10.98205,
+        47.461034
+       ],
+       [
+        10.981279,
+        47.461487
+       ],
+       [
+        10.980705,
+        47.461517
+       ],
+       [
+        10.979864,
+        47.461808
+       ],
+       [
+        10.9781,
+        47.461725
+       ],
+       [
+        10.977649,
+        47.461805
+       ],
+       [
+        10.977122,
+        47.462058
+       ],
+       [
+        10.976651,
+        47.46209
+       ],
+       [
+        10.976067,
+        47.462246
+       ],
+       [
+        10.974248,
+        47.462224
+       ],
+       [
+        10.97368,
+        47.462335
+       ],
+       [
+        10.973428,
+        47.462268
+       ],
+       [
+        10.973118,
+        47.461967
+       ],
+       [
+        10.972476,
+        47.461779
+       ],
+       [
+        10.971958,
+        47.461825
+       ],
+       [
+        10.971269,
+        47.462107
+       ],
+       [
+        10.971078,
+        47.462128
+       ],
+       [
+        10.970723,
+        47.462104
+       ],
+       [
+        10.970169,
+        47.461946
+       ],
+       [
+        10.969978,
+        47.461947
+       ],
+       [
+        10.9697,
+        47.46199
+       ],
+       [
+        10.968911,
+        47.462326
+       ],
+       [
+        10.968348,
+        47.462501
+       ],
+       [
+        10.966835,
+        47.462632
+       ],
+       [
+        10.965592,
+        47.462967
+       ],
+       [
+        10.96458,
+        47.463137
+       ],
+       [
+        10.964386,
+        47.463096
+       ],
+       [
+        10.964104,
+        47.462768
+       ],
+       [
+        10.963495,
+        47.462433
+       ],
+       [
+        10.96255,
+        47.46235
+       ],
+       [
+        10.962013,
+        47.462216
+       ],
+       [
+        10.961511,
+        47.461451
+       ],
+       [
+        10.961342,
+        47.461296
+       ],
+       [
+        10.96109,
+        47.461176
+       ],
+       [
+        10.960872,
+        47.461173
+       ],
+       [
+        10.960586,
+        47.461249
+       ],
+       [
+        10.960131,
+        47.461442
+       ],
+       [
+        10.959048,
+        47.461577
+       ],
+       [
+        10.95714,
+        47.461526
+       ],
+       [
+        10.956881,
+        47.461429
+       ],
+       [
+        10.956812,
+        47.461314
+       ],
+       [
+        10.956815,
+        47.461205
+       ],
+       [
+        10.956888,
+        47.46112
+       ],
+       [
+        10.957459,
+        47.46088
+       ],
+       [
+        10.957739,
+        47.460389
+       ],
+       [
+        10.957845,
+        47.460299
+       ],
+       [
+        10.959065,
+        47.459727
+       ],
+       [
+        10.960262,
+        47.458745
+       ],
+       [
+        10.96091,
+        47.458357
+       ],
+       [
+        10.961029,
+        47.458155
+       ],
+       [
+        10.960896,
+        47.457754
+       ],
+       [
+        10.961152,
+        47.457109
+       ],
+       [
+        10.961371,
+        47.456936
+       ],
+       [
+        10.961601,
+        47.456609
+       ],
+       [
+        10.962122,
+        47.456452
+       ],
+       [
+        10.962376,
+        47.456312
+       ],
+       [
+        10.962501,
+        47.456143
+       ],
+       [
+        10.962716,
+        47.456029
+       ],
+       [
+        10.962723,
+        47.455859
+       ],
+       [
+        10.962807,
+        47.455619
+       ],
+       [
+        10.962923,
+        47.455401
+       ],
+       [
+        10.96318,
+        47.455175
+       ],
+       [
+        10.963237,
+        47.455011
+       ],
+       [
+        10.963758,
+        47.454653
+       ],
+       [
+        10.964125,
+        47.454132
+       ],
+       [
+        10.964343,
+        47.453939
+       ],
+       [
+        10.964671,
+        47.453739
+       ],
+       [
+        10.965239,
+        47.453521
+       ],
+       [
+        10.965384,
+        47.453407
+       ],
+       [
+        10.965517,
+        47.453271
+       ],
+       [
+        10.965684,
+        47.452943
+       ],
+       [
+        10.966095,
+        47.45258
+       ],
+       [
+        10.966288,
+        47.452469
+       ],
+       [
+        10.966775,
+        47.452365
+       ],
+       [
+        10.966996,
+        47.452142
+       ],
+       [
+        10.967452,
+        47.452023
+       ],
+       [
+        10.967799,
+        47.451779
+       ],
+       [
+        10.968222,
+        47.451573
+       ],
+       [
+        10.968457,
+        47.451578
+       ],
+       [
+        10.968744,
+        47.451723
+       ],
+       [
+        10.969123,
+        47.451813
+       ],
+       [
+        10.969897,
+        47.451869
+       ],
+       [
+        10.970058,
+        47.451716
+       ],
+       [
+        10.970043,
+        47.451399
+       ],
+       [
+        10.970292,
+        47.450906
+       ],
+       [
+        10.970398,
+        47.450797
+       ],
+       [
+        10.970685,
+        47.450646
+       ],
+       [
+        10.970898,
+        47.450658
+       ],
+       [
+        10.971172,
+        47.450798
+       ],
+       [
+        10.971412,
+        47.450775
+       ],
+       [
+        10.971748,
+        47.450615
+       ],
+       [
+        10.972289,
+        47.450735
+       ],
+       [
+        10.972602,
+        47.450898
+       ],
+       [
+        10.972735,
+        47.451305
+       ],
+       [
+        10.972889,
+        47.451366
+       ],
+       [
+        10.974469,
+        47.451169
+       ],
+       [
+        10.975022,
+        47.451251
+       ],
+       [
+        10.975518,
+        47.451389
+       ],
+       [
+        10.976963,
+        47.451928
+       ],
+       [
+        10.978129,
+        47.45182
+       ],
+       [
+        10.979119,
+        47.451893
+       ],
+       [
+        10.979323,
+        47.451977
+       ],
+       [
+        10.979473,
+        47.452148
+       ],
+       [
+        10.979529,
+        47.452312
+       ],
+       [
+        10.979492,
+        47.452739
+       ],
+       [
+        10.979611,
+        47.453156
+       ],
+       [
+        10.979972,
+        47.453628
+       ],
+       [
+        10.980506,
+        47.454012
+       ],
+       [
+        10.98074,
+        47.454106
+       ],
+       [
+        10.981075,
+        47.454125
+       ],
+       [
+        10.9817,
+        47.453994
+       ],
+       [
+        10.982025,
+        47.454027
+       ],
+       [
+        10.983149,
+        47.454398
+       ],
+       [
+        10.983397,
+        47.45452
+       ],
+       [
+        10.983479,
+        47.454647
+       ],
+       [
+        10.983661,
+        47.454571
+       ],
+       [
+        10.983766,
+        47.454556
+       ],
+       [
+        10.984125,
+        47.454535
+       ],
+       [
+        10.984345,
+        47.454497
+       ],
+       [
+        10.984654,
+        47.454543
+       ],
+       [
+        10.984498,
+        47.454497
+       ],
+       [
+        10.984345,
+        47.454497
+       ],
+       [
+        10.984125,
+        47.454535
+       ],
+       [
+        10.983661,
+        47.454571
+       ],
+       [
+        10.983528,
+        47.454622
+       ],
+       [
+        10.983479,
+        47.454647
+       ],
+       [
+        10.983658,
+        47.455056
+       ],
+       [
+        10.983676,
+        47.455276
+       ],
+       [
+        10.984031,
+        47.4557
+       ],
+       [
+        10.984228,
+        47.455805
+       ],
+       [
+        10.984415,
+        47.455848
+       ],
+       [
+        10.985141,
+        47.455808
+       ],
+       [
+        10.985746,
+        47.455916
+       ],
+       [
+        10.986527,
+        47.455679
+       ],
+       [
+        10.98683,
+        47.455678
+       ],
+       [
+        10.989041,
+        47.456694
+       ],
+       [
+        10.98979,
+        47.457117
+       ],
+       [
+        10.990172,
+        47.457247
+       ],
+       [
+        10.990505,
+        47.457255
+       ],
+       [
+        10.990469,
+        47.457365
+       ],
+       [
+        10.990982,
+        47.457418
+       ]
+      ]
+     }
+    },
+    {
+     "id": "eibsee-nordufer",
+     "tourId": "eibsee-grainau",
+     "label": "Am Nordufer ein Stück hin und zurück",
+     "kind": "hike",
+     "shape": "out_and_back",
+     "start": {
+      "lat": 47.457418,
+      "lon": 10.990982
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 351,
+       "minutes": 6.9,
+       "inclinePercent": 7.6,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 351,
+       "toM": 703,
+       "minutes": 6.3,
+       "inclinePercent": 4.2,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 2,
+       "fromM": 703,
+       "toM": 1054,
+       "minutes": 6.0,
+       "inclinePercent": 5.5,
+       "ascentM": 0,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 3,
+       "fromM": 1054,
+       "toM": 1405,
+       "minutes": 7.6,
+       "inclinePercent": 7.5,
+       "ascentM": 15,
+       "surface": "gravel",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "eibsee-nordufer-x0",
+       "type": "bus_stop",
+       "name": "Eibsee",
+       "lat": 47.457401,
+       "lon": 10.991009,
+       "atM": 1404,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "eibsee-nordufer-a0",
+       "type": "bench",
+       "lat": 47.457354,
+       "lon": 10.990702,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a1",
+       "type": "bench",
+       "lat": 47.457359,
+       "lon": 10.990745,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a2",
+       "type": "bench",
+       "lat": 47.457365,
+       "lon": 10.990791,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a3",
+       "type": "bench",
+       "lat": 47.457381,
+       "lon": 10.99087,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a4",
+       "type": "bench",
+       "lat": 47.457391,
+       "lon": 10.990921,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a5",
+       "type": "bench",
+       "lat": 47.4574,
+       "lon": 10.990967,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a6",
+       "type": "bench",
+       "lat": 47.457211,
+       "lon": 10.990807,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a7",
+       "type": "bench",
+       "lat": 47.457188,
+       "lon": 10.990891,
+       "atM": 1405
+      },
+      {
+       "id": "eibsee-nordufer-a8",
+       "type": "toilet",
+       "lat": 47.457947,
+       "lon": 10.991977,
+       "atM": 1308
+      },
+      {
+       "id": "eibsee-nordufer-a9",
+       "type": "bench",
+       "lat": 47.459613,
+       "lon": 10.989501,
+       "atM": 1022
+      },
+      {
+       "id": "eibsee-nordufer-a10",
+       "type": "bench",
+       "lat": 47.460964,
+       "lon": 10.988024,
+       "atM": 580
+      },
+      {
+       "id": "eibsee-nordufer-a11",
+       "type": "bench",
+       "lat": 47.460376,
+       "lon": 10.988613,
+       "atM": 912
+      }
+     ],
+     "totalAscentM": 15,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        10.990982,
+        47.457418
+       ],
+       [
+        10.991157,
+        47.457458
+       ],
+       [
+        10.991747,
+        47.45753
+       ],
+       [
+        10.991783,
+        47.457569
+       ],
+       [
+        10.991705,
+        47.457864
+       ],
+       [
+        10.991546,
+        47.457966
+       ],
+       [
+        10.990638,
+        47.458185
+       ],
+       [
+        10.989929,
+        47.458513
+       ],
+       [
+        10.989801,
+        47.458665
+       ],
+       [
+        10.989795,
+        47.459266
+       ],
+       [
+        10.989431,
+        47.45959
+       ],
+       [
+        10.989245,
+        47.45991
+       ],
+       [
+        10.988507,
+        47.460418
+       ],
+       [
+        10.988376,
+        47.460579
+       ],
+       [
+        10.988216,
+        47.460954
+       ],
+       [
+        10.988119,
+        47.460981
+       ],
+       [
+        10.988094,
+        47.460973
+       ],
+       [
+        10.988036,
+        47.460937
+       ],
+       [
+        10.987987,
+        47.460917
+       ],
+       [
+        10.987299,
+        47.460721
+       ],
+       [
+        10.987126,
+        47.460811
+       ],
+       [
+        10.987051,
+        47.461197
+       ],
+       [
+        10.987126,
+        47.460811
+       ],
+       [
+        10.987202,
+        47.46075
+       ],
+       [
+        10.987299,
+        47.460721
+       ],
+       [
+        10.987488,
+        47.460769
+       ],
+       [
+        10.987987,
+        47.460917
+       ],
+       [
+        10.988094,
+        47.460973
+       ],
+       [
+        10.988119,
+        47.460981
+       ],
+       [
+        10.988166,
+        47.460975
+       ],
+       [
+        10.988216,
+        47.460954
+       ],
+       [
+        10.988276,
+        47.460859
+       ],
+       [
+        10.988376,
+        47.460579
+       ],
+       [
+        10.988507,
+        47.460418
+       ],
+       [
+        10.988664,
+        47.460288
+       ],
+       [
+        10.989245,
+        47.45991
+       ],
+       [
+        10.989431,
+        47.45959
+       ],
+       [
+        10.98974,
+        47.459334
+       ],
+       [
+        10.989795,
+        47.459266
+       ],
+       [
+        10.989828,
+        47.458951
+       ],
+       [
+        10.989801,
+        47.458665
+       ],
+       [
+        10.989832,
+        47.458596
+       ],
+       [
+        10.989929,
+        47.458513
+       ],
+       [
+        10.990318,
+        47.458309
+       ],
+       [
+        10.990638,
+        47.458185
+       ],
+       [
+        10.991238,
+        47.458021
+       ],
+       [
+        10.991546,
+        47.457966
+       ],
+       [
+        10.991705,
+        47.457864
+       ],
+       [
+        10.991722,
+        47.457804
+       ],
+       [
+        10.991783,
+        47.457569
+       ],
+       [
+        10.991772,
+        47.457547
+       ],
+       [
+        10.991747,
+        47.45753
+       ],
+       [
+        10.990982,
+        47.457418
+       ]
+      ]
+     }
+    },
+    {
+     "id": "eibsee-aussicht",
+     "tourId": "eibsee-grainau",
+     "label": "Kurzer Uferweg zum Aussichtspunkt",
+     "kind": "nature_spot",
+     "shape": "out_and_back",
+     "start": {
+      "lat": 47.457418,
+      "lon": 10.990982
+     },
+     "segments": [
+      {
+       "seq": 0,
+       "fromM": 0,
+       "toM": 431,
+       "minutes": 7.9,
+       "inclinePercent": 3.5,
+       "ascentM": 0,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      },
+      {
+       "seq": 1,
+       "fromM": 431,
+       "toM": 862,
+       "minutes": 8.3,
+       "inclinePercent": 3.8,
+       "ascentM": 9,
+       "surface": "paved",
+       "smoothness": null,
+       "exposed": false,
+       "shaded": null
+      }
+     ],
+     "exitPoints": [
+      {
+       "id": "eibsee-aussicht-x0",
+       "type": "bus_stop",
+       "name": "Eibsee",
+       "lat": 47.457401,
+       "lon": 10.991009,
+       "atM": 0,
+       "hints": null,
+       "lastVerified": null
+      },
+      {
+       "id": "eibsee-aussicht-x1",
+       "type": "parking",
+       "name": null,
+       "lat": 47.456988,
+       "lon": 10.99042,
+       "atM": 806,
+       "hints": null,
+       "lastVerified": null
+      }
+     ],
+     "amenities": [
+      {
+       "id": "eibsee-aussicht-a0",
+       "type": "toilet",
+       "lat": 47.456122,
+       "lon": 10.987901,
+       "atM": 290
+      },
+      {
+       "id": "eibsee-aussicht-a1",
+       "type": "toilet",
+       "lat": 47.456849,
+       "lon": 10.989164,
+       "atM": 164
+      },
+      {
+       "id": "eibsee-aussicht-a2",
+       "type": "bench",
+       "lat": 47.457354,
+       "lon": 10.990702,
+       "atM": 22
+      },
+      {
+       "id": "eibsee-aussicht-a3",
+       "type": "bench",
+       "lat": 47.457359,
+       "lon": 10.990745,
+       "atM": 19
+      },
+      {
+       "id": "eibsee-aussicht-a4",
+       "type": "bench",
+       "lat": 47.457365,
+       "lon": 10.990791,
+       "atM": 15
+      },
+      {
+       "id": "eibsee-aussicht-a5",
+       "type": "bench",
+       "lat": 47.457381,
+       "lon": 10.99087,
+       "atM": 9
+      },
+      {
+       "id": "eibsee-aussicht-a6",
+       "type": "bench",
+       "lat": 47.457391,
+       "lon": 10.990921,
+       "atM": 5
+      },
+      {
+       "id": "eibsee-aussicht-a7",
+       "type": "bench",
+       "lat": 47.4574,
+       "lon": 10.990967,
+       "atM": 2
+      },
+      {
+       "id": "eibsee-aussicht-a8",
+       "type": "bench",
+       "lat": 47.457211,
+       "lon": 10.990807,
+       "atM": 17
+      },
+      {
+       "id": "eibsee-aussicht-a9",
+       "type": "bench",
+       "lat": 47.457188,
+       "lon": 10.990891,
+       "atM": 13
+      },
+      {
+       "id": "eibsee-aussicht-a10",
+       "type": "bench",
+       "lat": 47.457159,
+       "lon": 10.990813,
+       "atM": 18
+      },
+      {
+       "id": "eibsee-aussicht-a11",
+       "type": "bench",
+       "lat": 47.457148,
+       "lon": 10.990843,
+       "atM": 16
+      }
+     ],
+     "totalAscentM": 9,
+     "shadeShare": null,
+     "geometry": {
+      "type": "LineString",
+      "coordinates": [
+       [
+        10.990982,
+        47.457418
+       ],
+       [
+        10.990702,
+        47.457374
+       ],
+       [
+        10.990469,
+        47.457365
+       ],
+       [
+        10.990505,
+        47.457255
+       ],
+       [
+        10.990172,
+        47.457247
+       ],
+       [
+        10.98979,
+        47.457117
+       ],
+       [
+        10.98952,
+        47.456995
+       ],
+       [
+        10.989445,
+        47.456956
+       ],
+       [
+        10.989041,
+        47.456694
+       ],
+       [
+        10.988128,
+        47.456256
+       ],
+       [
+        10.987635,
+        47.456072
+       ],
+       [
+        10.987023,
+        47.455757
+       ],
+       [
+        10.986891,
+        47.455697
+       ],
+       [
+        10.986693,
+        47.455659
+       ],
+       [
+        10.986251,
+        47.455756
+       ],
+       [
+        10.986527,
+        47.455679
+       ],
+       [
+        10.986693,
+        47.455659
+       ],
+       [
+        10.98683,
+        47.455678
+       ],
+       [
+        10.986891,
+        47.455697
+       ],
+       [
+        10.987635,
+        47.456072
+       ],
+       [
+        10.987699,
+        47.456088
+       ],
+       [
+        10.988128,
+        47.456256
+       ],
+       [
+        10.988749,
+        47.456563
+       ],
+       [
+        10.989041,
+        47.456694
+       ],
+       [
+        10.98979,
+        47.457117
+       ],
+       [
+        10.99008,
+        47.457229
+       ],
+       [
+        10.990172,
+        47.457247
+       ],
+       [
+        10.990355,
+        47.457265
+       ],
+       [
+        10.990505,
+        47.457255
+       ],
+       [
+        10.990469,
+        47.457365
+       ],
+       [
+        10.990982,
+        47.457418
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

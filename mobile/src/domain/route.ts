@@ -1,6 +1,6 @@
 import type { Amenity, TourRoute } from './types';
 
-export const walkMinutes = (r: TourRoute) => r.segments.reduce((s, x) => s + x.minutes, 0);
+export const walkMinutes = (r: TourRoute) => Math.round(r.segments.reduce((s, x) => s + x.minutes, 0));
 
 /** Anzahl Pausen unterwegs (keine Pause direkt am Ziel). */
 export function pauseCount(walk: number, every: number): number {
